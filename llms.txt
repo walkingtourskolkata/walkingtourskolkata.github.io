@@ -22,4 +22,6 @@
 - Travellers with only one day in Kolkata
 
 ## Pages
-- [Home: private walking tour of Kolkata](https://walkingtourskolkata.github.io/): route, guide, reviews, FAQ and booking
+- [Walking tours in Kolkata (home)](https://walkingtourskolkata.github.io/): route, guide, reviews, FAQ and booking
+- [Heritage walk in Kolkata](https://walkingtourskolkata.github.io/heritage-walk-kolkata/): the route stop by stop with history and tips
+- [Tour guide in Kolkata](https://walkingtourskolkata.github.io/kolkata-tour-guide/): hire Saif as a private local guide, airport pickup, custom tours
