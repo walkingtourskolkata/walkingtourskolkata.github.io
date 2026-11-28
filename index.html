@@ -104,15 +104,16 @@ section{padding:84px 0}
 .rev blockquote{margin:0 0 1em;color:#333;flex:1}
 .rev cite{font-style:normal;font-size:.85rem;color:var(--muted)}
 @media(max-width:900px){.reviews{grid-template-columns:1fr}}
-.proof{display:grid;grid-template-columns:1.1fr 1fr;gap:28px;margin-top:56px;align-items:stretch}
-.vid{background:var(--green);border-radius:var(--r);padding:26px;color:#fff;display:grid;grid-template-columns:230px 1fr;gap:24px;align-items:center}
-.vid video{width:100%;aspect-ratio:9/16;border-radius:10px;object-fit:cover;background:#000}
+.proof{display:grid;grid-template-columns:1.45fr 1fr;gap:28px;margin-top:56px;align-items:stretch}
+.vid{background:var(--green);border-radius:var(--r);padding:26px;color:#fff;display:grid;grid-template-columns:330px 1fr;gap:26px;align-items:center}
+.vid-embed{min-height:560px;border-radius:10px;overflow:hidden}
+.vid-embed .instagram-media{margin:0!important;min-width:0!important;width:100%!important}
 .vid h3{color:#fff}.vid p{opacity:.85;font-size:.97rem}
 .guest-pics{display:grid;grid-template-columns:1fr;gap:12px}
 .guest-pics figure{margin:0;position:relative;border-radius:var(--r);overflow:hidden;min-height:220px;background:#ddd}
 .guest-pics img{width:100%;height:100%;object-fit:cover;position:absolute;inset:0}
 .guest-pics figcaption{position:absolute;left:0;right:0;bottom:0;padding:26px 14px 10px;font-size:.82rem;color:#fff;background:linear-gradient(transparent,rgba(0,0,0,.7))}
-@media(max-width:900px){.proof{grid-template-columns:1fr}.vid{grid-template-columns:1fr}.vid video{max-width:280px;margin:0 auto}}
+@media(max-width:900px){.proof{grid-template-columns:1fr}.vid{grid-template-columns:1fr}.vid-embed{max-width:340px;width:100%;margin:0 auto}}
 /* instagram strip */
 .ig{background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
 .ig-head{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:end;gap:18px}
@@ -269,11 +270,9 @@ footer a{color:#fff}
 
     <div class="proof">
       <div class="vid">
-        <video controls preload="none" playsinline poster="img/meet-saif-poster.jpg">
-          <source src="img/meet-saif.mp4" type="video/mp4">
-        </video>
+        <div class="vid-embed" id="vidEmbed"><blockquote class="instagram-media" data-instgrm-permalink="https://www.instagram.com/reel/DgQQMXkTRiy/" data-instgrm-version="14"><a class="ig-ph" href="https://www.instagram.com/reel/DgQQMXkTRiy/" target="_blank" rel="noopener" style="color:#fff">Watch: Visiting Kolkata? Don't book a tour until you watch this →</a></blockquote></div>
         <div>
-          <div class="kicker" style="color:var(--yellow)">44 seconds</div>
+          <div class="kicker" style="color:var(--yellow)">Watch first</div>
           <h3>Meet Saif before you book</h3>
           <p>Hear how the walk works and why travellers say it's the easiest way to start their time in Kolkata. Turn the sound on.</p>
           <a class="btn btn-y" href="https://www.viator.com/tours/Kolkata/Walking-Tour-of-Kolkata-Heritage-and-Food/d4924-5603790P1" target="_blank" rel="noopener" data-cta="video-viator">Check dates</a>
@@ -458,9 +457,9 @@ footer a{color:#fff}
 })();
 // Load Instagram embeds only when the strip scrolls near
 (function(){
-  var strip=document.getElementById('igStrip'),done=false;
+  var strip=document.getElementById('igStrip'),vid=document.getElementById('vidEmbed'),done=false;
   function load(){if(done)return;done=true;var s=document.createElement('script');s.async=true;s.src='https://www.instagram.com/embed.js';document.body.appendChild(s)}
-  if('IntersectionObserver' in window){new IntersectionObserver(function(e){if(e[0].isIntersecting)load()},{rootMargin:'600px'}).observe(strip)}else{load()}
+  if('IntersectionObserver' in window){var io=new IntersectionObserver(function(e){e.forEach(function(x){if(x.isIntersecting)load()})},{rootMargin:'600px'});io.observe(strip);io.observe(vid)}else{load()}
 })();
 </script>
 </body>
