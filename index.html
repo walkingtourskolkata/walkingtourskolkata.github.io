@@ -31,7 +31,7 @@
 {"@type":"Question","name":"What about the heat?","acceptedAnswer":{"@type":"Answer","text":"October to March is the most comfortable season. In the hotter months choose an early morning or late afternoon start. There are shaded stops and indoor museums on the route, bottled water is included, and the pace is yours."}},
 {"@type":"Question","name":"Is the street food safe to eat?","acceptedAnswer":{"@type":"Answer","text":"You only try what you want to try. Saif points you to busy stalls where food is cooked fresh in front of you, bottled water is included, and you can tell him about allergies or a sensitive stomach before you start."}},
 {"@type":"Question","name":"Can I do the tour if I'm travelling solo?","acceptedAnswer":{"@type":"Answer","text":"Yes. Solo travellers are very welcome. The tour is private, so it is just you and Saif, at your pace, with plenty of time for questions."}},
-{"@type":"Question","name":"How much does the Kolkata walking tour cost?","acceptedAnswer":{"@type":"Answer","text":"From ₹2,643 (about US$30) per person on Viator, with discounted rates for kids. Entry to Victoria Memorial and the Indian Museum is not included."}}
+{"@type":"Question","name":"How much does the Kolkata walking tour cost?","acceptedAnswer":{"@type":"Answer","text":"Booked directly with Saif, the Heritage & Food Walk is from US$45 per person, all-inclusive (transfers between stops and entry fees), and groups of 4 or more get 5% off. It's also on Viator from ₹2,643 (about US$30) per person, with discounted rates for kids."}}
 ]}
 ]}
 </script>
@@ -162,6 +162,15 @@ summary::after{content:"+";position:absolute;right:0;top:14px;font-size:1.5rem;f
 details[open] summary::after{content:"–"}
 details p{margin:0 0 18px;color:#3a423e}
 @media(max-width:900px){.worries{grid-template-columns:1fr}.worries-img{position:relative;top:0}.worries-img img{aspect-ratio:16/10}}
+/* prices */
+.prices{background:#fff;border-top:1px solid var(--line)}
+.price-grid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:32px;align-items:start;margin-top:28px}
+.price-sheet{display:block;border:1px solid var(--line);border-radius:var(--r);overflow:hidden;box-shadow:0 10px 30px rgba(0,0,0,.08)}
+.price-sheet img{display:block;width:100%;height:auto}
+.price-list>div:not(.price-cta){background:var(--paper);border:1px solid var(--line);border-radius:12px;padding:16px 20px;margin-bottom:12px}
+.price-list h3{margin:0;font-size:1.05rem}.price-list p{margin:2px 0 6px;color:var(--muted);font-size:.92rem}.price-list b{font-family:Fraunces,serif;font-size:1.3rem}
+.price-cta{display:flex;flex-wrap:wrap;gap:12px;margin-top:18px}
+@media(max-width:820px){.price-grid{grid-template-columns:1fr}}
 /* booking */
 .book{position:relative;color:#fff;background:var(--green)}
 .book>img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:.28}
@@ -209,6 +218,7 @@ footer a{color:#fff}
       <a href="heritage-walk-kolkata/">Heritage walk</a>
       <a href="kolkata-tour-guide/">Tour guide</a>
       <a href="blog/">Travel guide</a>
+      <a href="#prices">Prices</a>
       <a href="#reviews">Reviews</a>
       <a href="#faq">Questions</a>
       <a class="btn btn-y" href="#book">Check dates</a>
@@ -231,7 +241,7 @@ footer a{color:#fff}
       <a class="btn btn-y" href="https://www.viator.com/tours/Kolkata/Walking-Tour-of-Kolkata-Heritage-and-Food/d4924-5603790P1" target="_blank" rel="noopener" data-cta="hero-viator">Check dates on Viator <svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
       <a class="btn btn-o" href="https://wa.me/919339802560?text=Hi%20Saif%2C%20I%20found%20you%20on%20your%20website.%20I%27d%20like%20to%20ask%20about%20the%20Kolkata%20walk." target="_blank" rel="noopener" data-cta="hero-whatsapp"><svg class="ico" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm5.8 14.2c-.2.7-1.4 1.3-2 1.4-.5.1-1.2.1-1.9-.1a17 17 0 0 1-1.8-.7c-3.1-1.3-5.1-4.5-5.3-4.7-.2-.2-1.3-1.7-1.3-3.2s.8-2.3 1.1-2.6c.3-.3.6-.4.8-.4h.6c.2 0 .4 0 .6.5l.9 2.1c.1.2.1.4 0 .6l-.3.5-.4.5c-.1.1-.3.3-.1.6.2.3.8 1.3 1.7 2.1 1.2 1 2.1 1.4 2.4 1.5.3.2.5.1.7-.1l.9-1.1c.2-.3.4-.2.7-.1l2 1c.3.1.5.2.6.3.1.2.1.8-.1 1.5z"/></svg>Ask Saif on WhatsApp</a>
     </div>
-    <p class="price-note">From ₹2,643 (about US$30) per person · 3–5 hours · Kids' rates available</p>
+    <p class="price-note">From US$45 per person, all-inclusive · 3–5 hours · Groups of 4+ get 5% off · <a href="#prices" style="color:inherit">See all prices</a></p>
   </div>
 </section>
 
@@ -333,7 +343,7 @@ footer a{color:#fff}
       </div>
       <div class="stop">
         <div class="stop-img"><img src="img/victoria-memorial-fountain.webp" alt="Victoria Memorial Hall, Kolkata, with fountain" loading="lazy"></div>
-        <div><span class="num">2</span><h3>Victoria Memorial Hall</h3><p>Kolkata's white-marble icon and its gardens. Saif tells the story of the Raj, the city that was once the capital of British India, and the people who built it.</p><div class="meta"><span>About 2 hours</span><span>Entry ₹500, not included</span></div></div>
+        <div><span class="num">2</span><h3>Victoria Memorial Hall</h3><p>Kolkata's white-marble icon and its gardens. Saif tells the story of the Raj, the city that was once the capital of British India, and the people who built it.</p><div class="meta"><span>About 2 hours</span><span>Entry included</span></div></div>
       </div>
       <div class="stop">
         <div class="stop-img"><img src="img/st-pauls-cathedral.webp" alt="St Paul's Cathedral, Kolkata" loading="lazy"></div>
@@ -345,13 +355,13 @@ footer a{color:#fff}
       </div>
       <div class="stop">
         <div class="stop-img"><img src="img/chowringhee-metropolitan-building.webp" alt="Metropolitan Building and a yellow taxi on Chowringhee, Kolkata" loading="lazy"><small>Chowringhee, on the way to the Indian Museum</small></div>
-        <div><span class="num">5</span><h3>Indian Museum</h3><p>India's oldest museum, founded in 1814, set among the grand buildings of Chowringhee. Fossils, sculpture and an Egyptian mummy, with Saif picking out the stories worth your time.</p><div class="meta"><span>About 1 hour</span><span>Entry ₹500, not included</span></div></div>
+        <div><span class="num">5</span><h3>Indian Museum</h3><p>India's oldest museum, founded in 1814, set among the grand buildings of Chowringhee. Fossils, sculpture and an Egyptian mummy, with Saif picking out the stories worth your time.</p><div class="meta"><span>About 1 hour</span><span>Entry included</span></div></div>
       </div>
     </div>
 
     <div class="inc">
-      <div><h3>Included</h3><ul><li>Private local guide for 3 to 5 hours</li><li>Homemade mango lassi</li><li>Bottled water</li><li>Meeting at Esplanade, or airport pickup</li></ul></div>
-      <div><h3>Not included</h3><ul><li>Entry tickets: Victoria Memorial and Indian Museum, ₹500 each per person</li><li>Private car or taxi, if you'd like one (paid by you)</li><li>Not wheelchair accessible</li></ul></div>
+      <div><h3>Included</h3><ul><li>Private local guide for 3 to 5 hours</li><li>Homemade mango lassi</li><li>Bottled water</li><li>Entry tickets for Victoria Memorial and the Indian Museum</li><li>Transfers between stops</li><li>Meeting at Esplanade, or airport pickup</li></ul></div>
+      <div><h3>Not included</h3><ul><li>A private car for the whole day, if you'd like one (paid by you)</li><li>Not wheelchair accessible</li></ul></div>
     </div>
   </div>
 </section>
@@ -412,6 +422,28 @@ footer a{color:#fff}
   </div>
 </section>
 
+<!-- PRICES -->
+<section id="prices" class="prices">
+  <div class="wrap">
+    <div class="kicker">Tours &amp; prices</div>
+    <h2>Pick your walk</h2>
+    <p class="lead">Every price is per person and all-inclusive: transfers between stops and entry fees, no hidden costs. Groups of 4 or more get 5% off.</p>
+    <div class="price-grid">
+      <a class="price-sheet" href="img/Tours%20%20prices%20A42x.png" target="_blank" rel="noopener"><img src="img/Tours%20%20prices%20A42x.png" alt="Walking Tours Kolkata price list: Heritage and Food Walk from US$45, Sunrise River Walk from US$39, Eco Park and Biswa Bangla from US$35, private half or full-day tours US$45 to 90 per person" loading="lazy" width="1588" height="2246"></a>
+      <div class="price-list">
+        <div><h3>Heritage &amp; Food Walk</h3><p>3–5 hours · Central Kolkata</p><b>from US$45</b></div>
+        <div><h3>Sunrise River Walk</h3><p>2–3 hours · Flower market, Howrah Bridge, ferry to Prinsep Ghat</p><b>from US$39</b></div>
+        <div><h3>Eco Park &amp; Biswa Bangla</h3><p>3–4 hours · New Town</p><b>from US$35</b></div>
+        <div><h3>Private half-day &amp; full-day tours</h3><p>Fully customised: your places, your pace, your food stops</p><b>US$45–90</b></div>
+        <div class="price-cta">
+          <a class="btn btn-g" href="img/Tours%20%20prices%20A42x.png" download="Walking-Tours-Kolkata-prices.png" data-cta="prices-download">Download price list</a>
+          <a class="btn btn-line" href="https://wa.me/919339802560?text=Hi%20Saif%2C%20I%20saw%20your%20price%20list.%20I%27d%20like%20to%20book%20a%20walk.%20Date%3A%20%20Group%20size%3A%20" target="_blank" rel="noopener" data-cta="prices-whatsapp">Book on WhatsApp</a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
 <!-- 5. TWO BOOKING PATHS -->
 <section class="book" id="book">
   <img src="img/victoria-memorial-taxis.webp" alt="Yellow taxis outside Victoria Memorial, Kolkata" loading="lazy">
@@ -442,7 +474,7 @@ footer a{color:#fff}
           <li>Pay in cash on the day</li>
         </ul>
         <a class="btn btn-g" href="https://wa.me/919339802560?text=Hi%20Saif%2C%20I%20found%20you%20on%20your%20website.%20I%27d%20like%20to%20book%20the%20Kolkata%20walk.%20Date%3A%20%20Group%20size%3A%20" target="_blank" rel="noopener" data-cta="book-whatsapp">Message Saif on WhatsApp</a>
-        <p class="small">Prefer to call? <a href="tel:+917797948695">+91 77979 48695</a></p>
+        <p class="small">From US$45 per person, all-inclusive · <a href="#prices">See all prices</a><br>Prefer to call? <a href="tel:+917797948695">+91 77979 48695</a></p>
       </div>
     </div>
   </div>
