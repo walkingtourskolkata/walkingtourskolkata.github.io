@@ -8,8 +8,12 @@ function gtag(){dataLayer.push(arguments);}
 gtag('js', new Date());
 gtag('config', 'G-FRSCC6Q1EP');
 document.addEventListener('click', function (e) {
-  var a = e.target.closest && e.target.closest('a[href^="tel:"]');
-  if (a) gtag('event', 'call_click', { link_url: a.href });
+  var a = e.target.closest && e.target.closest('a[href]');
+  if (!a) return;
+  var h = a.href;
+  if (h.indexOf('tel:') === 0) gtag('event', 'call_click', { link_url: h });
+  else if (h.indexOf('viator.com') > -1) gtag('event', 'viator_click', { link_url: h });
+  else if (h.indexOf('wa.me') > -1 || h.indexOf('whatsapp.com') > -1) gtag('event', 'whatsapp_click', { link_url: h });
 });
 </script>
 <title>Best Time to Visit Kolkata: Weather by Month and Festival Dates</title><meta name="description" content="The best time to visit Kolkata is November to February. See Kolkata&#x27;s weather month by month, the big festivals and what to pack for each season."><link rel="canonical" href="https://walkingtourskolkata.github.io/blog/best-time-to-visit-kolkata">
