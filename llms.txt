@@ -12,8 +12,9 @@
 - Price booked directly: from US$45 per person, all-inclusive; groups of 4+ get 5% off
 - Price on Viator: from ₹2,643 (about US$30) per person; discounted rates for kids; entry tickets not included
 - Other tours (booked directly, per person, all-inclusive): Sunrise River Walk 2–3 h from US$39; Eco Park & Biswa Bangla 3–4 h from US$35; private half-day or full-day tours US$45–90
-- Price list image: https://walkingtourskolkata.github.io/img/Tours%20%20prices%20A42x.png
-- Languages: English and two more
+- Price list image: https://walkingtourskolkata.github.io/img/tours-prices-kolkata.webp
+- Language: tours are guided in English. The website can be read in Spanish, French, Portuguese, Chinese, Malay and Indonesian via Google Translate
+- Payment when booked directly: no advance payment, pay in cash on the day; reschedule any time on WhatsApp
 - Cancellation on Viator: free up to 24 hours before
 - Book on Viator: https://www.viator.com/tours/Kolkata/Walking-Tour-of-Kolkata-Heritage-and-Food/d4924-5603790P1
 - WhatsApp: +91 93398 02560 · Phone: +91 77979 48695
@@ -28,6 +29,13 @@
 - [Walking tours in Kolkata (home)](https://walkingtourskolkata.github.io/): route, guide, reviews, FAQ and booking
 - [Heritage walk in Kolkata](https://walkingtourskolkata.github.io/heritage-walk-kolkata/): the route stop by stop with history and tips
 - [Tour guide in Kolkata](https://walkingtourskolkata.github.io/kolkata-tour-guide/): hire Saif as a private local guide, airport pickup, custom tours
+- [Kolkata food walk](https://walkingtourskolkata.github.io/kolkata-food-tour/): chai, mango lassi and trusted street food; from US$45, or a custom private food tour
+- [Sunrise River Walk](https://walkingtourskolkata.github.io/sunrise-walk-kolkata/): Mullick Ghat flower market, Howrah Bridge, Howrah Station, ferry to Prinsep Ghat; 2–3 h from US$39
+- [Eco Park & Biswa Bangla tour](https://walkingtourskolkata.github.io/eco-park-kolkata-tour/): New Town's Eco Park and Biswa Bangla Gate; 3–4 h from US$35
+- [Private tours in Kolkata](https://walkingtourskolkata.github.io/private-tour-kolkata/): custom half-day or full-day tours US$45–90, airport pickup available
+- [Kolkata metro map 2026](https://walkingtourskolkata.github.io/kolkata-metro-map/): all 5 lines, stations, interchanges, fares, timings, nearest station to each sight (free tool)
+- [Kolkata tourist map](https://walkingtourskolkata.github.io/kolkata-map/): interactive map of sights with nearest metro and walking time (free tool)
+- [Kolkata route planner](https://walkingtourskolkata.github.io/kolkata-route-planner/): step-by-step metro, bus, ferry and cab directions between sights, stations and the airport (free tool)
 - [Kolkata travel guide](https://walkingtourskolkata.github.io/blog/): planning articles for first-time visitors
 - [Is Kolkata safe for tourists? An honest local guide](https://walkingtourskolkata.github.io/blog/is-kolkata-safe-for-tourists): Is Kolkata safe for tourists? A local guide's honest answer on crime, traffic, scams, solo female travel, nights out and health, with practical tips.
 - [Best time to visit Kolkata: weather by month and festivals](https://walkingtourskolkata.github.io/blog/best-time-to-visit-kolkata): The best time to visit Kolkata is November to February. See Kolkata's weather month by month, the big festivals and what to pack for each season.
