@@ -2,6 +2,18 @@
 <html lang="en">
 <head>
 <meta charset="utf-8">
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-FRSCC6Q1EP"></script>
+<script>
+window.dataLayer = window.dataLayer || [];
+function gtag(){dataLayer.push(arguments);}
+gtag('js', new Date());
+gtag('config', 'G-FRSCC6Q1EP');
+document.addEventListener('click', function (e) {
+  var a = e.target.closest && e.target.closest('a[href^="tel:"]');
+  if (a) gtag('event', 'call_click', { link_url: a.href });
+});
+</script>
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Heritage Walk in Kolkata | Private Guided Heritage Walking Tour</title>
 <meta name="description" content="A private heritage walk in Kolkata with a local guide: Victoria Memorial, St Paul's Cathedral, Nandan and the Indian Museum, with chai and mango lassi. 3–5 hours, rated 5.0.">
