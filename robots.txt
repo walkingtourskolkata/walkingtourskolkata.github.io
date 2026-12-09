@@ -20,4 +20,4 @@ Allow: /
 User-agent: PerplexityBot
 Allow: /
 
-Sitemap: https://walkingtourskolkata.github.io/sitemap.xml
+Sitemap: https://walkingtourskolkata.com/sitemap.xml
