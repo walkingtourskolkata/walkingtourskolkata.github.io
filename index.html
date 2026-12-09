@@ -2,6 +2,18 @@
 <html lang="en">
 <head>
 <meta charset="utf-8">
+  <!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-FRSCC6Q1EP"></script>
+<script>
+window.dataLayer = window.dataLayer || [];
+function gtag(){dataLayer.push(arguments);}
+gtag('js', new Date());
+gtag('config', 'G-FRSCC6Q1EP');
+document.addEventListener('click', function (e) {
+  var a = e.target.closest && e.target.closest('a[href^="tel:"]');
+  if (a) gtag('event', 'call_click', { link_url: a.href });
+});
+</script>
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Walking Tours in Kolkata | Private Heritage &amp; Food Walks</title>
 <meta name="description" content="Private walking tours in Kolkata with Saif, a local guide rated 5.0. Victoria Memorial, St Paul's Cathedral, chai and mango lassi. Free cancellation.">
