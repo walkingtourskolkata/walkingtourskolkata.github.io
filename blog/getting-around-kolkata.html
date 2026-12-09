@@ -27,7 +27,7 @@ document.addEventListener('click', function (e) {
 *{box-sizing:border-box}
 html{scroll-behavior:smooth}
 body{margin:0;font-family:Inter,system-ui,sans-serif;color:var(--ink);background:var(--paper);font-size:17px;line-height:1.6;-webkit-font-smoothing:antialiased}
-img,video{max-width:100%;display:block}
+img,video{max-width:100%;display:block;height:auto}
 a{color:inherit}
 h1,h2,h3{font-family:Fraunces,Georgia,serif;font-weight:650;line-height:1.12;margin:0 0 .5em;letter-spacing:-.01em}
 h2{font-size:clamp(1.9rem,3.6vw,2.7rem)}
@@ -204,10 +204,12 @@ footer a{color:#fff}
 .card div{padding:18px 20px 22px}.card h3{font-size:1.15rem;margin:0 0 .4em}.card p{margin:0;color:var(--muted);font-size:.93rem}
 @media(max-width:900px){.cards{grid-template-columns:1fr 1fr}}@media(max-width:600px){.cards{grid-template-columns:1fr}}
 .nav .wrap{height:72px}.brand img{height:58px;width:auto;display:block;background:#fff;border-radius:10px;padding:5px 12px}@media(max-width:820px){.nav .wrap{height:62px}.brand img{height:44px;padding:4px 9px}}
-</style></head><body>
-<header class="nav"><div class="wrap"><a class="brand" href="../" aria-label="Walking Tours Kolkata home"><img src="/img/logo-walking-tours-kolkata.png" alt="Walking Tours Kolkata" width="625" height="156"></a><nav><a href="../#walk">The walk</a><a href="../heritage-walk-kolkata/">Heritage walk</a><a href="./">Travel guide</a><a href="../#reviews">Reviews</a><a class="btn btn-y" href="../#book">Check dates</a></nav></div></header>
-<main><section class="phero"><img src="../img/chowringhee-metropolitan-building.webp" alt="Yellow taxi and the Metropolitan Building on Chowringhee"><div class="wrap"><div class="crumbs"><a href="../">Walking Tours Kolkata</a> › <a href="./">Kolkata travel guide</a></div><h1>Getting around Kolkata: airport, metro, taxis and ferries</h1><p class="byline">By Saif, local guide · Updated 28 November 2026</p></div></section><section><div class="wrap"><article class="prose"><p>The easiest way to get around Kolkata is a mix of the metro for long distances, app cabs for door-to-door trips, and walking in the compact heritage centre. Since August 2025 the metro reaches the airport, and an underwater line crosses the river to Howrah Station, so the city is easier to navigate than ever.</p>
-<h3>From the airport to the city</h3>
+.prose h2.sec{font-size:1.3rem;margin-top:1.6em}
+</style><script src="/assets/wtk-translate.js" defer></script>
+</head><body>
+<header class="nav"><div class="wrap"><a class="brand" href="../" aria-label="Walking Tours Kolkata home"><img src="/img/logo-walking-tours-kolkata.png" alt="Walking Tours Kolkata" width="625" height="156"></a><nav><a href="/#prices">Tours</a><a href="/kolkata-map/">Kolkata map</a><a href="/kolkata-metro-map/">Metro map</a><a href="/kolkata-route-planner/">Route planner</a><a href="/blog/">Travel guide</a><a class="btn btn-y" href="/#book">Check dates</a></nav></div></header>
+<main><section class="phero"><img src="../img/chowringhee-metropolitan-building.webp" alt="Yellow taxi and the Metropolitan Building on Chowringhee" width="1400" height="933"><div class="wrap"><div class="crumbs"><a href="../">Walking Tours Kolkata</a> › <a href="./">Kolkata travel guide</a></div><h1>Getting around Kolkata: airport, metro, taxis and ferries</h1><p class="byline">By Saif, local guide · Updated 28 November 2026</p></div></section><section><div class="wrap"><article class="prose"><p>The easiest way to get around Kolkata is a mix of the metro for long distances, app cabs for door-to-door trips, and walking in the compact heritage centre. Since August 2025 the metro reaches the airport, and an underwater line crosses the river to Howrah Station, so the city is easier to navigate than ever.</p>
+<h2 class="sec">From the airport to the city</h2>
 <p>Kolkata's Netaji Subhas Chandra Bose International Airport (CCU) is about 15 to 20 km from the city centre. You have three main options.</p>
 <ul>
 <li><strong>Metro.</strong> Jai Hind (Bimanbandar) station, linked to the airport, opened on 22 August 2025 on the Yellow Line (<a target="_blank" rel="noopener" href="https://www.pmindia.gov.in/en/news_updates/pm-lays-foundation-stone-inaugurates-multiple-development-projects-worth-over-rs-5200">Prime Minister's Office</a>). Ride it to Noapara and change to the Blue Line for Esplanade, Park Street and south Kolkata. It's cheap and avoids traffic, but it isn't ideal with big suitcases at rush hour. Check current hours and connections on Metro Railway Kolkata's website.</li>
@@ -215,7 +217,7 @@ footer a{color:#fff}
 <li><strong>Prepaid taxi.</strong> Pay a fixed fare at the official prepaid counter inside the terminal, then hand the slip to the driver. A good option if your phone isn't working yet.</li>
 </ul>
 <p>Avoid touts in the arrivals hall offering rides.</p>
-<h3>The Kolkata metro</h3>
+<h2 class="sec">The Kolkata metro</h2>
 <p>Kolkata opened India's first metro in 1984, and the network has grown fast in recent years. The lines most useful for visitors are:</p>
 <table>
 <thead>
@@ -228,7 +230,7 @@ footer a{color:#fff}
 <tbody>
 <tr>
 <td>Blue Line</td>
-<td>Dakshineswar in the north to New Garia (Kavi Subhash) in the south</td>
+<td>Dakshineswar in the north to Shahid Khudiram in the south (the Blue Line platforms at Kavi Subhash are closed for rebuilding)</td>
 <td>Esplanade, Park Street, Maidan, Kalighat, Dakshineswar</td>
 </tr>
 <tr>
@@ -241,29 +243,42 @@ footer a{color:#fff}
 <td>Noapara to Jai Hind (airport)</td>
 <td>The airport</td>
 </tr>
+<tr>
+<td>Orange Line</td>
+<td>Kavi Subhash (New Garia) to Beleghata, weekdays only</td>
+<td>EM Bypass and south-east Kolkata</td>
+</tr>
+<tr>
+<td>Purple Line</td>
+<td>Joka to Majerhat</td>
+<td>Behala, south-west Kolkata</td>
+</tr>
 </tbody>
 </table>
 <p>The Green Line runs under the Hooghly river between Howrah and the city centre, India's first underwater metro section (<a target="_blank" rel="noopener" href="https://www.lokmattimes.com/national/metro-railway-kolkata-conducts-first-trial-run-between-sealdah-esplanade/amp/">Lokmat Times / IANS</a>). Since its final stretch opened in August 2025, it connects Howrah and Sealdah stations directly (<a target="_blank" rel="noopener" href="https://www.jica.go.jp/english/overseas/india/information/press/2025/1572983_59609.html">JICA</a>).</p>
+<p>See every station, fares and timings on our <a href="/kolkata-metro-map/">Kolkata metro map</a>, or get step-by-step directions between sights with the free <a href="/kolkata-route-planner/">Kolkata route planner</a>.</p>
 <p><strong>Tips:</strong> buy a token or a QR ticket at the station, keep your bag in front of you in crowded carriages, and avoid the morning and evening rush hours if you can. Some seats are reserved for women and older passengers. Ticket options change, so check at the station.</p>
-<h3>App cabs and yellow taxis</h3>
+<h2 class="sec">App cabs and yellow taxis</h2>
 <p><strong>App cabs</strong> (Uber and Ola) are the simplest door-to-door option. Prices are set in the app, and you can share your trip with a friend. Bike and auto-rickshaw options are cheaper for short hops if you travel light.</p>
 <p><strong>Yellow taxis</strong>, the classic Ambassador cars, are part of Kolkata's character, but fewer run every year as older vehicles are retired. Insist on the meter, or agree the fare before you get in. If a driver refuses to go where you want, simply wave down another.</p>
-<h3>Auto-rickshaws and buses</h3>
+<h2 class="sec">Auto-rickshaws and buses</h2>
 <p>Auto-rickshaws in Kolkata usually run on fixed shared routes rather than taking you anywhere you choose. They're cheap and quick once you know the routes, which takes local help. City buses are colourful and very cheap but crowded, with destinations often written in Bengali, so they're best with a local.</p>
-<h3>Trams</h3>
+<h2 class="sec">Trams</h2>
 <p>Kolkata has Asia's oldest surviving tram network, but it has shrunk to just a couple of routes, reported in 2026 as Gariahat to Esplanade and Esplanade to Shyambazar (<a target="_blank" rel="noopener" href="https://curlytales.com/kolkata/trending/not-out-kolkatas-iconic-tram-service-completes-major-milestone-locals-demand/">Curly Tales</a>). In mid-2026 the state government announced plans to revive and modernise the trams (<a target="_blank" rel="noopener" href="https://theprint.in/india/govt-to-bring-back-ac-trams-in-kolkata-new-route-may-link-dakshineswar-kalighat-temples/2975093/">ThePrint / PTI</a>). A tram ride is a lovely slow way to see the city if one is running during your visit. Check which routes are running during your visit.</p>
-<h3>Ferries on the Hooghly</h3>
+<h2 class="sec">Ferries on the Hooghly</h2>
 <p>River ferries are cheap, cool and give you the best views of Howrah Bridge. Useful crossings link Howrah with the Kolkata side, and a ferry also runs between Dakshineswar and Belur Math. Check current routes and timings at the ghat.</p>
-<h3>Walking</h3>
+<h2 class="sec">Walking</h2>
 <p>The heritage centre, from Esplanade and the Maidan to Victoria Memorial and Park Street, is very walkable, and walking is the best way to notice the details. Take care crossing roads, use subways where you can, and avoid the midday heat in summer. Our guide to <a href="/blog/is-kolkata-safe-for-tourists">staying safe in Kolkata</a> has more road-crossing tips.</p>
-<h3>Hand-pulled rickshaws</h3>
+<h2 class="sec">Hand-pulled rickshaws</h2>
 <p>Kolkata is one of the last cities in the world where hand-pulled rickshaws still work, mostly in older central and north Kolkata neighbourhoods. Whether to ride one is a personal choice. If you photograph a puller, ask first, and consider paying for a short ride or tipping for their time.</p>
-<h3>Paying for transport</h3>
+<h2 class="sec">Paying for transport</h2>
 <p>Carry small cash for buses, autos, ferries and taxis. Metro tickets and app cabs can be paid digitally. Foreign visitors can use India's UPI phone payments through a prepaid wallet called UPI One World, issued through authorised providers (<a target="_blank" rel="noopener" href="https://npci.org.in/what-we-do/upi-one-world">NPCI</a>). Ask at the airport or a money exchange about availability.</p>
-<h3>Getting to your walking tour</h3>
+<h2 class="sec">Getting to your walking tour</h2>
 <p>Saif's walking tour meets near Esplanade metro station, gate 5, right where the Blue and Green Lines meet, so it's easy from almost anywhere. Saif can also meet you at the airport when you land. See the <a href="/">private walking tour in Kolkata</a> or plan your days with our <a href="/blog/kolkata-itinerary-3-days">Kolkata itinerary</a>.</p><div class="cta-box"><h2>Explore Kolkata with a local</h2><p>Saif's private walking tour covers Victoria Memorial, St Paul's Cathedral, Nandan and the Indian Museum in 3 to 5 hours, with chai and a homemade mango lassi. Rated 5.0 on Viator and Tripadvisor.</p><div class="cta-row"><a class="btn btn-y" href="https://www.viator.com/tours/Kolkata/Walking-Tour-of-Kolkata-Heritage-and-Food/d4924-5603790P1" target="_blank" rel="noopener">Check dates on Viator</a><a class="btn btn-o" href="https://wa.me/919339802560?text=Hi%20Saif%2C%20I%20found%20you%20on%20your%20website.%20I%20read%20your%20Kolkata%20travel%20guide." target="_blank" rel="noopener"><svg class="ico" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm5.8 14.2c-.2.7-1.4 1.3-2 1.4-.5.1-1.2.1-1.9-.1a17 17 0 0 1-1.8-.7c-3.1-1.3-5.1-4.5-5.3-4.7-.2-.2-1.3-1.7-1.3-3.2s.8-2.3 1.1-2.6c.3-.3.6-.4.8-.4h.6c.2 0 .4 0 .6.5l.9 2.1c.1.2.1.4 0 .6l-.3.5-.4.5c-.1.1-.3.3-.1.6.2.3.8 1.3 1.7 2.1 1.2 1 2.1 1.4 2.4 1.5.3.2.5.1.7-.1l.9-1.1c.2-.3.4-.2.7-.1l2 1c.3.1.5.2.6.3.1.2.1.8-.1 1.5z"/></svg>Ask Saif on WhatsApp</a></div></div><p>More from the <a href="./">Kolkata travel guide</a> · <a href="https://www.instagram.com/walkingtourskolkata/" target="_blank" rel="noopener">See real guests on Instagram</a></p></article></div></section></main>
-<footer><div class="wrap"><div><b style="color:#fff;font-family:Fraunces,serif;font-size:1.1rem">Walking Tours Kolkata</b><br>Private heritage and food walks in Kolkata, India.<br>Some city photos via Pexels.<br><a href="../">Walking tours in Kolkata</a> · <a href="../heritage-walk-kolkata/">Heritage walk</a> · <a href="../kolkata-tour-guide/">Tour guide</a> · <a href="../blog/">Kolkata travel guide</a></div>
-<div>WhatsApp <a href="https://wa.me/919339802560">+91 93398 02560</a><br>Call <a href="tel:+917797948695">+91 77979 48695</a><br>Instagram <a href="https://www.instagram.com/walkingtourskolkata/">@walkingtourskolkata</a></div></div></footer>
+<footer><div class="wrap">
+  <div><b style="color:#fff;font-family:Fraunces,serif;font-size:1.1rem">Walking Tours Kolkata</b><br>Private heritage and food walks in Kolkata, India.<br>Some city photos via Pexels.<br><a href="/">Walking tours in Kolkata</a> · <a href="/heritage-walk-kolkata/">Heritage walk</a> · <a href="/kolkata-food-tour/">Food tour</a> · <a href="/sunrise-walk-kolkata/">Sunrise river walk</a> · <a href="/eco-park-kolkata-tour/">Eco Park tour</a> · <a href="/private-tour-kolkata/">Private tours</a> · <a href="/kolkata-tour-guide/">Tour guide</a><br>Free tools: <a href="/kolkata-map/">Kolkata tourist map</a> · <a href="/kolkata-metro-map/">Kolkata metro map</a> · <a href="/kolkata-route-planner/">Route planner</a> · <a href="/blog/">Kolkata travel guide</a></div>
+  <div>WhatsApp <a href="https://wa.me/919339802560">+91 93398 02560</a><br>Call <a href="tel:+917797948695">+91 77979 48695</a><br>Instagram <a href="https://www.instagram.com/walkingtourskolkata/">@walkingtourskolkata</a></div>
+</div></footer>
 <div class="mbar" id="mbar"><a class="btn btn-y" href="https://www.viator.com/tours/Kolkata/Walking-Tour-of-Kolkata-Heritage-and-Food/d4924-5603790P1" target="_blank" rel="noopener">Check availability</a><a class="btn wa" href="https://wa.me/919339802560?text=Hi%20Saif%2C%20I%20found%20you%20on%20your%20website.%20I%20read%20your%20Kolkata%20travel%20guide." target="_blank" rel="noopener" aria-label="WhatsApp Saif"><svg class="ico" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm5.8 14.2c-.2.7-1.4 1.3-2 1.4-.5.1-1.2.1-1.9-.1a17 17 0 0 1-1.8-.7c-3.1-1.3-5.1-4.5-5.3-4.7-.2-.2-1.3-1.7-1.3-3.2s.8-2.3 1.1-2.6c.3-.3.6-.4.8-.4h.6c.2 0 .4 0 .6.5l.9 2.1c.1.2.1.4 0 .6l-.3.5-.4.5c-.1.1-.3.3-.1.6.2.3.8 1.3 1.7 2.1 1.2 1 2.1 1.4 2.4 1.5.3.2.5.1.7-.1l.9-1.1c.2-.3.4-.2.7-.1l2 1c.3.1.5.2.6.3.1.2.1.8-.1 1.5z"/></svg>WhatsApp</a></div>
 <script>(function(){var b=document.getElementById('mbar');function u(){b.classList.toggle('on',window.scrollY>420)}addEventListener('scroll',u,{passive:true});u()})();</script>
 </body></html>
