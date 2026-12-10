@@ -85,3 +85,20 @@ a:hover .vt-line{background:var(--green);color:#fff!important}
 .news-form button,.news-form input[type=submit]{font:inherit!important;font-weight:700!important;background:var(--yellow)!important;color:var(--ink)!important;border:0!important;border-radius:999px!important;padding:.75em 1.4em!important;height:auto!important;cursor:pointer!important}
 .news-form label,.news-form [class*=consent]{font-family:Inter,system-ui,sans-serif!important;font-size:.85rem!important;line-height:1.45!important;color:var(--ink)!important}
 @media(max-width:900px){.news-box{grid-template-columns:1fr;padding:26px 20px}}
+/* blog post components */
+.prose .qa{background:#fff7dc;border:1px solid #f0dfa6;border-left:5px solid var(--yellow);border-radius:12px;padding:16px 20px;margin:0 0 26px}
+.prose .qa p{margin:0}.prose .qa .qa-k{font-size:.75rem;letter-spacing:.14em;text-transform:uppercase;font-weight:700;color:#8a6a10;margin:0 0 4px}
+.prose .tip{background:#eef5f0;border:1px solid #cfe3d6;border-radius:12px;padding:14px 18px;margin:20px 0}
+.prose .tip b:first-child{color:#1c5a3d}
+.prose figure{margin:24px 0}.prose figure img{width:100%;height:auto;border-radius:14px;display:block}
+.prose figcaption{font-size:.8rem;color:var(--muted);margin-top:6px}.prose figcaption a{color:var(--muted)}
+.prose table{width:100%;border-collapse:collapse;margin:18px 0;font-size:.95rem;background:#fff;border-radius:12px;overflow:hidden}
+.prose th,.prose td{padding:.65rem .8rem;border-bottom:1px solid var(--line);text-align:left;vertical-align:top}.prose th{background:#f3efe6;font-size:.88rem}
+.prose .tbl{overflow-x:auto}
+.prose .mid-cta{background:var(--green);color:#e9efe9;border-radius:14px;padding:18px 20px;margin:28px 0;display:flex;gap:14px;align-items:center;justify-content:space-between;flex-wrap:wrap}
+.prose .mid-cta p{margin:0;flex:1 1 300px}.prose .mid-cta b{color:#fff}
+.prose .mid-cta .btn{white-space:nowrap}
+.prose .related{background:#faf7f1;border:1px solid var(--line);border-radius:14px;padding:6px 20px 14px;margin:28px 0}
+.prose .related ul{margin:0;padding-left:1.1em}.prose .related li{margin:4px 0}
+.prose .srcs{font-size:.88rem;color:var(--muted);margin-top:22px}.prose .srcs h3{font-size:1rem;color:var(--ink);margin:0 0 6px}.prose .srcs ul{padding-left:1.1em;margin:0 0 6px}
+.prose .credits{font-size:.8rem;color:var(--muted)}
