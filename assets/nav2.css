@@ -103,3 +103,4 @@ a:hover .vt-line{background:var(--green);color:#fff!important}
 .prose .srcs{font-size:.88rem;color:var(--muted);margin-top:22px}.prose .srcs h3{font-size:1rem;color:var(--ink);margin:0 0 6px}.prose .srcs ul{padding-left:1.1em;margin:0 0 6px}
 .prose .credits{font-size:.8rem;color:var(--muted)}
 .prose .mid-cta p{color:#dfe8e2}.prose .mid-cta b{color:#fff}
+.prose .cta-box a{color:#f4c23d}.prose .cta-box .btn-y{color:#1a1405}.prose .cta-box a.btn-o[href*="wa.me"],.cta-box a.btn-o[href*="wa.me"]{background:#25d366;border-color:#25d366;color:#fff}
