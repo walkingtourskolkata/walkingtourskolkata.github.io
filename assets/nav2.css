@@ -71,3 +71,17 @@ a:hover .vt-line{background:var(--green);color:#fff!important}
 @media(max-width:900px){.choose{padding:56px 0}.choose-grid{grid-template-columns:1fr;gap:26px}}
 .guest-pics img{object-position:50% 12%}
 @media(max-width:900px){.guest-pics figure{aspect-ratio:1/1;min-height:0;max-width:560px;width:100%;justify-self:center}.guest-pics img{object-position:50% 8%}}
+.news{padding:64px 0}
+.news-box{background:var(--green);color:#e9efe9;border-radius:20px;padding:36px;display:grid;grid-template-columns:1.1fr 1fr;gap:36px;align-items:center}
+.news h2{color:#fff;margin:0 0 .4em}
+.news-copy p{margin:0 0 10px}
+.news-copy ul{margin:0;padding-left:1.1em;display:grid;gap:4px;font-size:.95rem}
+.news-form{background:#fff;color:var(--ink);border-radius:16px;padding:22px}
+.news-label{font-weight:700;font-size:1rem;margin:0 0 8px}
+.news-fine{font-size:.78rem;color:var(--muted);margin:10px 0 0;line-height:1.5}
+.news-fine a{color:var(--muted)}
+.news-form [data-form],.news-form form,.news-form .emailoctopus-form-wrapper,.news-form .inline-container{max-width:none!important;width:100%!important;margin:0!important;padding:0!important;background:transparent!important;box-shadow:none!important}
+.news-form input[type=email],.news-form input[type=text]{font:inherit!important;font-size:1rem!important;padding:.7em .85em!important;border:1px solid #cfc8b8!important;border-radius:10px!important;height:auto!important;width:100%!important;box-sizing:border-box!important}
+.news-form button,.news-form input[type=submit]{font:inherit!important;font-weight:700!important;background:var(--yellow)!important;color:var(--ink)!important;border:0!important;border-radius:999px!important;padding:.75em 1.4em!important;height:auto!important;cursor:pointer!important}
+.news-form label,.news-form [class*=consent]{font-family:Inter,system-ui,sans-serif!important;font-size:.85rem!important;line-height:1.45!important;color:var(--ink)!important}
+@media(max-width:900px){.news-box{grid-template-columns:1fr;padding:26px 20px}}
