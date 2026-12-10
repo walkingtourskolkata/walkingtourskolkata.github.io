@@ -104,3 +104,4 @@ a:hover .vt-line{background:var(--green);color:#fff!important}
 .prose .credits{font-size:.8rem;color:var(--muted)}
 .prose .mid-cta p{color:#dfe8e2}.prose .mid-cta b{color:#fff}
 .prose .cta-box a{color:#f4c23d}.prose .cta-box .btn-y{color:#1a1405}.prose .cta-box a.btn-o[href*="wa.me"],.cta-box a.btn-o[href*="wa.me"]{background:#25d366;border-color:#25d366;color:#fff}
+.card .pc{display:block;font-size:.72rem;color:var(--muted);margin-top:10px;font-weight:400}
