@@ -130,8 +130,10 @@ section{padding:84px 0}
 /* hide the likes/comments bar of Instagram embeds */
 .ig-strip>div,.vid-embed{overflow:hidden}
 .ig-strip iframe.instagram-media-rendered,.vid-embed iframe.instagram-media-rendered{clip-path:inset(0 0 110px 0);margin-bottom:-110px!important}
-.ig-strip>div{min-height:450px}.vid-embed{min-height:450px}
-.ig-ph{display:flex;align-items:center;justify-content:center;height:100%;min-height:560px;color:var(--muted);font-size:.9rem;text-decoration:none;text-align:center;padding:20px}
+.ig-strip>div,.vid-embed{position:relative;height:510px}
+/* pin Instagram embeds to the top-left of a fixed box so loading them does not shift the page (CLS) */
+.ig-strip .instagram-media,.vid-embed .instagram-media{position:absolute!important;top:0!important;left:0!important}
+.ig-ph{display:flex;align-items:center;justify-content:center;height:100%;min-height:510px;color:var(--muted);font-size:.9rem;text-decoration:none;text-align:center;padding:20px}
 /* walk */
 .walk{position:relative;margin-top:50px}
 .stop{display:grid;grid-template-columns:1.15fr 1fr;gap:46px;align-items:center;margin-bottom:64px}
