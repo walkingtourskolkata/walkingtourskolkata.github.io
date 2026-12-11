@@ -107,3 +107,7 @@ a:hover .vt-line{background:var(--green);color:#fff!important}
 .card .pc{display:block;font-size:.72rem;color:var(--muted);margin-top:10px;font-weight:400}
 .cta-box .cta-h{font-family:Fraunces,Georgia,serif;font-weight:650;line-height:1.12;letter-spacing:-.01em;font-size:clamp(1.6rem,3.2vw,2.3rem);color:#fff;margin:0 0 .5em}
 .related .rel-h{font-family:Fraunces,Georgia,serif;font-weight:650;line-height:1.2;font-size:1.3rem;margin:.8em 0 .4em;color:inherit}
+/* mobile: wide tables scroll inside their own box instead of the whole page */
+@media(max-width:700px){.prose table{display:block;max-width:100%;overflow-x:auto;-webkit-overflow-scrolling:touch}}
+/* mobile: bigger tap targets for small text links (footer, breadcrumbs, trust line, related links) */
+@media(max-width:700px){footer a{display:inline-block;padding:9px 2px}.crumbs a{display:inline-block;padding:10px 0}.htrust a{display:inline-block;padding:9px 0}.related li a{display:inline-block;padding:7px 0}}
