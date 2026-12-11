@@ -105,3 +105,5 @@ a:hover .vt-line{background:var(--green);color:#fff!important}
 .prose .mid-cta p{color:#dfe8e2}.prose .mid-cta b{color:#fff}
 .prose .cta-box a{color:#f4c23d}.prose .cta-box .btn-y{color:#1a1405}.prose .cta-box a.btn-o[href*="wa.me"],.cta-box a.btn-o[href*="wa.me"]{background:#25d366;border-color:#25d366;color:#fff}
 .card .pc{display:block;font-size:.72rem;color:var(--muted);margin-top:10px;font-weight:400}
+.cta-box .cta-h{font-family:Fraunces,Georgia,serif;font-weight:650;line-height:1.12;letter-spacing:-.01em;font-size:clamp(1.6rem,3.2vw,2.3rem);color:#fff;margin:0 0 .5em}
+.related .rel-h{font-family:Fraunces,Georgia,serif;font-weight:650;line-height:1.2;font-size:1.3rem;margin:.8em 0 .4em;color:inherit}
