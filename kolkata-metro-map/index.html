@@ -447,6 +447,18 @@ footer a{color:#fff}
   <a class="btn btn-y" href="/maps/kolkata-metro-map.pdf" download data-map="metro" data-act="pdf">Download PDF (330 KB)</a> <a class="btn btn-o" href="/maps/kolkata-metro-map.webp" target="_blank" rel="noopener" style="color:#fff;border-color:#fff">View full size</a> <a class="btn btn-o wa-dl" data-map="metro" style="color:#fff;border-color:#fff" href="https://wa.me/919339802560?text=Hi%20Saif%2C%20please%20send%20me%20the%20Kolkata%20Metro%20Map%20PDF." target="_blank" rel="noopener"><svg class="ico" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2z"/></svg> Get the free PDF on WhatsApp</a>
   <p class="fine">Tap the button, press send in WhatsApp, and Saif replies with the PDF. Your number is used only to send the map and answer your Kolkata questions. No spam, no newsletters.</p>
 </div>
+<section class="usemap" id="use-this-map" aria-labelledby="use-this-map-h">
+<style>.usemap{border:1px solid var(--line,#e3e0d8);border-radius:14px;padding:1.3em 1.4em;margin:1.8em 0;background:#fff}.usemap h2{margin-top:0}.usemap label{display:block;font-weight:600;margin:1em 0 .35em}.usemap textarea{width:100%;box-sizing:border-box;font:13px/1.45 ui-monospace,Menlo,Consolas,monospace;padding:.7em;border:1px solid var(--line,#e3e0d8);border-radius:8px;background:#faf8f3;resize:vertical}.usemap .btn{margin-top:.5em}.usemap .fine2{font-size:.88rem;color:var(--muted,#5f6b65);margin:.9em 0 0}</style>
+<h2 id="use-this-map-h">Use this map on your website or blog</h2>
+<p>Travel bloggers, hotels, hostels, schools and journalists are welcome to use our Kolkata maps for free. Copy the code below and paste it into your page. Please keep the credit line, so your readers can always reach the full-size, up-to-date version.</p>
+<label for="embed-metro-map">Kolkata Metro Map</label>
+<textarea id="embed-metro-map" rows="4" readonly>&lt;a href=&quot;https://walkingtourskolkata.com/kolkata-metro-map/&quot;&gt;&lt;img src=&quot;https://walkingtourskolkata.com/maps/kolkata-metro-map.webp&quot; alt=&quot;Kolkata Metro map with all lines and stations&quot; width=&quot;1400&quot; height=&quot;1333&quot; style=&quot;max-width:100%;height:auto&quot;&gt;&lt;/a&gt;
+&lt;p&gt;Map: &lt;a href=&quot;https://walkingtourskolkata.com/kolkata-metro-map/&quot;&gt;Kolkata Metro Map&lt;/a&gt; by Walking Tours Kolkata.&lt;/p&gt;</textarea>
+<button type="button" class="btn btn-y" data-copy="embed-metro-map">Copy code</button>
+<p class="fine2">The image updates automatically whenever we update the map. Questions about using the map? <a href="mailto:walkingtourskolkata@gmail.com">Email Saif</a>. Looking for a city map too? See the <a href="/kolkata-map/#use-this-map">Kolkata tourist map</a>.</p>
+<script>document.addEventListener("click",function(e){var b=e.target.closest&&e.target.closest("[data-copy]");if(!b)return;var t=document.getElementById(b.getAttribute("data-copy"));t.select();var ok=function(){b.textContent="Copied";setTimeout(function(){b.textContent="Copy code"},2000)};if(navigator.clipboard){navigator.clipboard.writeText(t.value).then(ok,function(){document.execCommand("copy");ok()})}else{document.execCommand("copy");ok()}if(typeof gtag==="function")gtag("event","map_embed_copy",{map_name:b.getAttribute("data-copy")});});</script>
+</section>
+
 <h2 id="lines">All lines and stations</h2>
 <div class="tablewrap"><table><thead><tr><th>Line</th><th>Runs between</th><th>Best for visitors</th></tr></thead><tbody>
 <tr><td><span style="color:#1f6fd1">●</span> Blue</td><td>Dakshineswar – Shahid Khudiram (25 stations)</td><td>Esplanade, Park Street, Maidan, Kalighat, Dakshineswar, north Kolkata</td></tr>
