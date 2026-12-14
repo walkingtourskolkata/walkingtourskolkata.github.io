@@ -662,7 +662,8 @@ window.open('https://wa.me/919339802560?text='+encodeURIComponent(t),'_blank','n
       </div>
       <div class="news-form" id="newsForm">
         <p class="news-label">Get the free weekly letter</p>
-        <script async src="https://eocampaign1.com/form/2e28e0dc-f45e-11f1-bfb5-8fe25281cb20.js" data-form="2e28e0dc-f45e-11f1-bfb5-8fe25281cb20"></script>
+        <div id="eo-wrap" style="min-height:180px"><span id="eo-slot"></span></div>
+        <script>(function(){var box=document.getElementById("newsForm"),slot=document.getElementById("eo-slot"),done=false;function load(){if(done)return;done=true;var s=document.createElement("script");s.async=true;s.src="https://eocampaign1.com/form/2e28e0dc-f45e-11f1-bfb5-8fe25281cb20.js";s.setAttribute("data-form","2e28e0dc-f45e-11f1-bfb5-8fe25281cb20");slot.parentNode.replaceChild(s,slot);}if("IntersectionObserver" in window){var io=new IntersectionObserver(function(e){if(e[0].isIntersecting){io.disconnect();load();}},{rootMargin:"800px 0px"});io.observe(box);}else{load();}})();</script>
         <p class="news-fine">No spam, one email a week. You'll get a quick email to confirm your subscription. Your email is used only for this newsletter and is never sold. This form is protected by reCAPTCHA and the Google <a href="https://policies.google.com/privacy" target="_blank" rel="noopener">Privacy Policy</a> and <a href="https://policies.google.com/terms" target="_blank" rel="noopener">Terms</a> apply.</p>
       </div>
     </div>
