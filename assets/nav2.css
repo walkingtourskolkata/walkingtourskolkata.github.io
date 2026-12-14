@@ -111,3 +111,156 @@ a:hover .vt-line{background:var(--green);color:#fff!important}
 @media(max-width:700px){.prose table{display:block;max-width:100%;overflow-x:auto;-webkit-overflow-scrolling:touch}}
 /* mobile: bigger tap targets for small text links (footer, breadcrumbs, trust line, related links) */
 @media(max-width:700px){footer a{display:inline-block;padding:9px 2px}.crumbs a{display:inline-block;padding:10px 0}.htrust a{display:inline-block;padding:9px 0}.related li a{display:inline-block;padding:7px 0}}
+
+/* Walking Tours Kolkata — visual refresh (CSS only).
+   Loaded last in <head>, after each page's own styles. It changes look only:
+   no content, markup, links or scripts are touched. */
+
+/* ---------- 1. Design tokens ---------- */
+:root{
+  --ink:#14201a; --muted:#56625b; --paper:#f8f6f1; --card:#fff;
+  --green:#0e2a1f; --green2:#174232; --green3:#1f5a43;
+  --yellow:#f5c02e; --yellow2:#e7ab12; --yellow-soft:#fff6d9;
+  --line:#e9e4da; --line2:rgba(20,32,26,.08);
+  --link:#13614a; --r:16px; --r-sm:12px;
+  --sh-1:0 1px 2px rgba(16,30,22,.06),0 2px 8px rgba(16,30,22,.04);
+  --sh-2:0 2px 4px rgba(16,30,22,.05),0 12px 28px rgba(16,30,22,.09);
+  --sh-3:0 4px 10px rgba(16,30,22,.06),0 22px 48px rgba(16,30,22,.14);
+  --ease:cubic-bezier(.2,.7,.2,1);
+}
+
+/* ---------- 2. Base & typography ---------- */
+body{background:var(--paper);color:var(--ink);line-height:1.65;text-rendering:optimizeLegibility}
+::selection{background:#f9dc85;color:var(--ink)}
+h1,h2,h3{letter-spacing:-.018em}
+h2{line-height:1.1}
+h3{letter-spacing:-.01em}
+p,li{text-wrap:pretty}
+h1,h2,.display,.cta-h{text-wrap:balance}
+.lead{color:var(--muted);line-height:1.6}
+.kicker{display:flex;width:fit-content;align-items:center;gap:10px;color:#8a5f00;font-size:.74rem;letter-spacing:.17em}
+.kicker::before{content:"";width:22px;height:2px;border-radius:2px;background:var(--yellow);flex:none}
+.phero .kicker,.hero .kicker,.book .kicker,.feel .kicker{color:var(--yellow)}
+a{text-underline-offset:.18em;text-decoration-thickness:1px}
+section{padding:clamp(60px,7.5vw,96px) 0}
+
+/* accessible, consistent focus */
+a:focus-visible,button:focus-visible,summary:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible{outline:3px solid #2f8f6b;outline-offset:3px;border-radius:10px}
+
+/* ---------- 3. Buttons ---------- */
+.btn{border-radius:var(--r-sm);font-weight:600;letter-spacing:.005em;min-height:48px;padding:.85em 1.4em;transition:transform .18s var(--ease),background .18s,box-shadow .18s,border-color .18s}
+.btn:hover{transform:translateY(-1px)}
+.btn:active{transform:translateY(0)}
+.btn-y{background:var(--yellow);color:#1a1405;box-shadow:0 1px 0 rgba(0,0,0,.06),0 6px 16px rgba(231,171,18,.32)}
+.btn-y:hover{background:var(--yellow2);box-shadow:0 1px 0 rgba(0,0,0,.06),0 10px 22px rgba(231,171,18,.38)}
+.btn-o{border:1.5px solid rgba(255,255,255,.55);background:rgba(255,255,255,.08);-webkit-backdrop-filter:blur(6px);backdrop-filter:blur(6px)}
+.btn-o:hover{background:rgba(255,255,255,.16);border-color:#fff}
+.btn-g{background:var(--green);box-shadow:var(--sh-1)}.btn-g:hover{background:var(--green2)}
+.btn-line{border:1.5px solid var(--ink);background:transparent}.btn-line:hover{background:var(--ink);color:#fff}
+.vt{border-radius:10px;padding:.6em 1.05em;font-size:.86rem;letter-spacing:.005em}
+.vt:hover,a:hover>div>.vt,a:hover .vt{background:var(--green3)}
+.vt-line{border-width:1.5px}
+
+/* ---------- 4. Navigation ---------- */
+.nav{background:rgba(255,255,255,.94);color:var(--ink);-webkit-backdrop-filter:saturate(1.4) blur(12px);backdrop-filter:saturate(1.4) blur(12px);box-shadow:0 1px 0 var(--line),0 8px 24px rgba(16,30,22,.05)}
+.brand img{background:transparent!important;padding:0!important;border-radius:0!important;height:54px!important}
+.nav2 .n2-link,.nav2 .dd-btn{color:var(--ink);opacity:1;font-weight:500}
+@media(min-width:821px){
+.nav2 .n2-link:hover,.nav2 .dd-btn:hover,.nav2 .dd.open .dd-btn{background:#f2efe7}
+.nav2 .dd-menu{border:1px solid var(--line2);box-shadow:var(--sh-3);border-radius:16px;padding:8px}
+}
+.nav nav.nav2 .dd-menu a:hover{background:#f5f2ea}
+.nav .btn{min-height:42px;padding:.55em 1.15em}
+.nav2-toggle{color:var(--ink);background:#f3f1eb;border:1px solid var(--line)}
+@media(max-width:820px){.brand img{height:42px!important}.nav .btn{min-height:40px}}
+
+/* ---------- 5. Heroes ---------- */
+.hero::after{background:linear-gradient(90deg,rgba(8,20,14,.86) 0%,rgba(8,20,14,.58) 46%,rgba(8,20,14,.1) 100%),linear-gradient(0deg,rgba(8,20,14,.8),transparent 48%)}
+.hero .display{letter-spacing:-.02em}
+.hero .sub{line-height:1.55}
+.stars b,.htrust b{letter-spacing:1px}
+.snap{border-radius:10px;box-shadow:0 30px 60px rgba(0,0,0,.45),0 0 0 1px rgba(0,0,0,.04)}
+.phero>img{opacity:.6}
+.phero::after{background:linear-gradient(90deg,rgba(8,20,14,.92) 0%,rgba(8,20,14,.7) 50%,rgba(8,20,14,.35) 100%),linear-gradient(0deg,rgba(8,20,14,.55),transparent 55%)}
+.phero .wrap{padding-top:clamp(56px,8vw,96px);padding-bottom:clamp(44px,6vw,72px)}
+.phero h1{letter-spacing:-.02em}
+.crumbs{display:flex;align-items:center;width:fit-content;flex-wrap:wrap;gap:4px;background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.14);border-radius:999px;padding:.3em .95em;opacity:1;color:#e3ebe6}
+
+/* ---------- 6. Strips & trust ---------- */
+.trustbar{background:var(--green2)}
+.trustbar li::before{content:"✓";display:inline-grid;place-items:center;width:18px;height:18px;border-radius:50%;background:rgba(245,192,46,.16);font-size:.7rem;margin-right:.6em}
+.ffstrip{background:var(--yellow-soft);border-color:#f2e0a3}
+
+/* ---------- 7. Cards & surfaces ---------- */
+.card,.tcard,.rev,.facts div,.inc>div,.path,.guestshot,.enq,.news-form,.choose-list li,.prose .related,.price-sheet{border:1px solid var(--line2);box-shadow:var(--sh-1)}
+.card,.tcard{border-radius:18px;transition:transform .22s var(--ease),box-shadow .22s var(--ease)}
+.card:hover,.tcard:hover{transform:translateY(-3px);box-shadow:var(--sh-3)}
+.card img,.tcard img{transition:transform .5s var(--ease)}
+.card:hover img,.tcard:hover img{transform:scale(1.04)}
+.card h3,.tcard h3{line-height:1.2}
+.tcard b{font-family:Fraunces,Georgia,serif;font-size:1.08rem;color:var(--ink);letter-spacing:-.01em}
+.rev{border-radius:18px;padding:28px}
+.rev .st{color:#e0a400}
+.rev blockquote{color:#2a332e;line-height:1.6}
+.facts div{border-radius:14px;padding:18px}
+.price-list>div:not(.price-cta){background:#fff;border:1px solid var(--line2);box-shadow:var(--sh-1);border-radius:14px;transition:box-shadow .2s}
+.price-list>div:not(.price-cta):hover{box-shadow:var(--sh-2)}
+.price-sheet{border-radius:18px;box-shadow:var(--sh-2)}
+.choose-list li{background:#fff}
+.choose-card,.cta-box,.news-box,.vid{box-shadow:var(--sh-2);background-image:radial-gradient(120% 90% at 100% 0%,rgba(245,192,46,.1),transparent 55%)}
+.cta-box{border-radius:22px}
+.stop-img,.worries-img{border-radius:20px;box-shadow:var(--sh-2)}
+.num{background:var(--yellow);color:var(--green);box-shadow:0 4px 12px rgba(231,171,18,.35)}
+.meta span{background:#fff;border:1px solid var(--line)}
+.pom{border-radius:20px}
+.guide-photo .badge{border-radius:14px;box-shadow:var(--sh-2);border-color:var(--line2)}
+
+/* FAQ */
+details{border:1px solid var(--line2);border-radius:14px;box-shadow:var(--sh-1);transition:box-shadow .2s}
+details[open]{box-shadow:var(--sh-2)}
+summary{padding-right:44px}
+summary::after{top:50%;transform:translateY(-50%);width:28px;height:28px;display:grid;place-items:center;border-radius:50%;background:#f3f0e8;color:var(--ink);font-size:1.15rem;line-height:1}
+details[open] summary::after{background:var(--yellow)}
+
+/* ---------- 8. Long-form (tour pages, blog) ---------- */
+.prose p,.prose li{color:#28312c;line-height:1.75}
+.prose a{color:var(--link);text-decoration-color:rgba(19,97,74,.35)}
+.prose a:hover{text-decoration-color:currentColor}
+.prose figure{border-radius:18px}
+.prose figure img{border-radius:18px;box-shadow:var(--sh-2)}
+.prose figcaption{padding:10px 2px 0}
+.prose .qa{border-radius:14px;background:var(--yellow-soft)}
+.prose .tip{border-radius:14px;background:#eef6f1}
+.prose .mid-cta{border-radius:18px;box-shadow:var(--sh-2);padding:20px 22px}
+.prose table,.compare table{border-radius:14px;overflow:hidden;box-shadow:var(--sh-1);border:1px solid var(--line2)}
+.prose th,.compare th{background:#f4f1e9;color:var(--ink);font-weight:600;letter-spacing:.01em}
+.prose tr:nth-child(even) td{background:#fcfbf8}
+.byline{color:#d7e2db}
+
+/* ---------- 9. Forms ---------- */
+.enq{border-radius:18px}
+.enq input,.enq select,.enq textarea,.news-form input[type=email],.news-form input[type=text]{border:1px solid #d6cfbf!important;border-radius:12px!important;transition:border-color .15s,box-shadow .15s}
+.enq input:focus,.enq select:focus,.enq textarea:focus,.news-form input:focus{border-color:#2f8f6b!important;box-shadow:0 0 0 4px rgba(47,143,107,.15)!important;outline:none}
+.news-form{border-radius:18px}
+.news-form button,.news-form input[type=submit]{border-radius:12px!important}
+
+/* ---------- 10. Footer & mobile bar ---------- */
+footer{background:#0a1711;color:#aebcb4;line-height:1.8}
+footer a{text-decoration-color:rgba(255,255,255,.3)}
+footer a:hover{color:var(--yellow)}
+.mbar{background:rgba(255,255,255,.96);-webkit-backdrop-filter:blur(10px);backdrop-filter:blur(10px);border-top:1px solid var(--line2)}
+.mbar .btn{min-height:48px}
+
+/* ---------- 11. Mobile ---------- */
+@media(max-width:820px){
+  body{font-size:16.5px}
+  .wrap{padding:0 20px}
+  .hero .cta-row .btn,.phero .cta-row .btn{flex:1 1 100%;justify-content:center}
+  .card:hover,.tcard:hover{transform:none}
+  .rev{padding:22px}
+  .cta-box{padding:26px 22px}
+}
+
+/* ---------- 12. Motion preference ---------- */
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{transition:none!important;scroll-behavior:auto!important}.card:hover img,.tcard:hover img{transform:none}}
+@media(max-width:700px){.crumbs{padding:0 .9em;font-size:.82rem}.crumbs a{padding:8px 0}}
