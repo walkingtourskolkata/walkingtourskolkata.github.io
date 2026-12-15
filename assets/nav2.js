@@ -8,3 +8,7 @@ n.querySelectorAll('.nav2-panel a').forEach(function(a){a.addEventListener('clic
 document.addEventListener('click',function(e){if(!n.contains(e.target)){closeAll();setMenu(false)}});
 document.addEventListener('keydown',function(e){if(e.key==='Escape'){closeAll();setMenu(false)}});
 })();
+
+/* Meta Pixel (Walking Tours Kolkata website, ID 2049227919087119): page views + WhatsApp and booking clicks */
+(function(){if(window.fbq)return;!function(f,b,e,v,n,t,s){if(f.fbq)return;n=f.fbq=function(){n.callMethod?n.callMethod.apply(n,arguments):n.queue.push(arguments)};if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';n.queue=[];t=b.createElement(e);t.async=!0;t.src=v;s=b.getElementsByTagName(e)[0];s.parentNode.insertBefore(t,s)}(window,document,'script','https://connect.facebook.net/en_US/fbevents.js');fbq('init','2049227919087119');fbq('track','PageView');
+document.addEventListener('click',function(e){var a=e.target.closest&&e.target.closest('a[href]');if(!a)return;var h=a.href;if(h.indexOf('wa.me')>-1||h.indexOf('whatsapp.com')>-1){fbq('track','Contact',{content_name:'whatsapp'});}else if(h.indexOf('viator.com')>-1||h.indexOf('tripadvisor.')>-1||h.indexOf('getyourguide.')>-1){fbq('track','Lead',{content_name:'booking_click'});}},true);})();
