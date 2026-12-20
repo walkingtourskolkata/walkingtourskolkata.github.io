@@ -227,6 +227,44 @@ footer a{color:#fff}
 .nav nav a{white-space:nowrap}@media(max-width:1180px){.nav nav{gap:16px;font-size:.88rem}}@media(max-width:1060px){.nav nav a[href="#reviews"]{display:none}}
 </style>
 <link rel="stylesheet" href="/assets/nav2.css">
+<style id="conv2">
+section.first{padding-top:44px}
+.has-aside{display:grid;grid-template-columns:minmax(0,780px) 300px;gap:56px;align-items:start}
+.has-aside>.prose{grid-column:1;grid-row:1}
+.bookbox{grid-column:2;grid-row:1;position:sticky;top:96px;background:var(--card);border:1px solid var(--line);border-radius:var(--r);padding:22px;box-shadow:0 10px 30px rgba(0,0,0,.06)}
+.bookbox .bb-name{font-size:.8rem;text-transform:uppercase;letter-spacing:.08em;color:var(--muted);font-weight:600}
+.bookbox .bb-price{font-family:Fraunces,serif;font-size:1.7rem;font-weight:650;margin:.15em 0 0}
+.bookbox .bb-price small{font-family:Inter,sans-serif;font-size:.85rem;font-weight:500;color:var(--muted)}
+.bookbox .bb-sub{font-size:.88rem;color:var(--muted);margin:.2em 0 .9em}
+.bookbox .bb-stars{font-size:.88rem;margin:0 0 1em}.bookbox .bb-stars b{color:#e8a500;letter-spacing:.05em}
+.bookbox .btn{width:100%;justify-content:center;white-space:normal}
+.bookbox ul{list-style:none;padding:0;margin:1em 0 .6em;font-size:.88rem}
+.bookbox li{padding:.25em 0 .25em 1.4em;position:relative}.bookbox li::before{content:"✓";position:absolute;left:0;color:#1c7a4a;font-weight:700}
+.bookbox .bb-alt{font-size:.82rem;color:var(--muted);margin:.4em 0 0}
+.viator-alt{font-size:.9rem;opacity:.85;margin:.9em 0 0}.viator-alt a{color:inherit}
+.cta-box .viator-alt{opacity:1;color:var(--muted)}
+.minirevs{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin:30px 0 8px}
+.minirevs blockquote{margin:0;background:var(--card);border:1px solid var(--line);border-radius:12px;padding:16px;font-size:.93rem;line-height:1.5}
+.minirevs blockquote b{display:block;color:#e8a500;font-size:.85rem;margin-bottom:.35em}
+.minirevs cite{display:block;font-style:normal;font-size:.78rem;color:var(--muted);margin-top:.6em}.minirevs cite a{color:inherit}
+.revsnap{display:flex;gap:18px;align-items:center;margin:14px 0 0;font-size:.92rem;color:var(--muted)}
+.revsnap img{width:120px;height:90px;object-fit:cover;border-radius:10px;flex:0 0 auto}
+.stopcta{background:#fff7df;border:1px solid #f1dd9f;border-radius:10px;padding:.7em 1em;font-size:.93rem}
+.stopcta a{font-weight:600}
+.howit{counter-reset:s;list-style:none;padding:0;display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin:24px 0}
+.howit li{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:16px 16px 16px 52px;position:relative;font-size:.93rem}
+.howit li::before{counter-increment:s;content:counter(s);position:absolute;left:16px;top:14px;width:26px;height:26px;border-radius:50%;background:var(--yellow);font-weight:700;display:flex;align-items:center;justify-content:center;font-size:.85rem}
+@media(max-width:1060px){.has-aside{display:block}.bookbox{display:none}}
+@media(max-width:720px){.minirevs,.howit{grid-template-columns:1fr}}
+.tourbox{display:flex;gap:18px;align-items:center;background:var(--green);color:#fff;border-radius:16px;padding:20px 22px;margin:26px 0}
+.tourbox .tb-k{font-size:.75rem;text-transform:uppercase;letter-spacing:.09em;color:var(--yellow);font-weight:700;margin:0}
+.tourbox .tb-t{font-family:Fraunces,serif;font-size:1.25rem;font-weight:650;margin:.15em 0 .3em;color:#fff}
+.tourbox p.tb-x{color:#dfe7e1;font-size:.93rem;margin:0}
+.tourbox .tb-b{display:flex;flex-direction:column;gap:8px;flex:0 0 auto}
+.tourbox .btn{padding:.7em 1.1em;font-size:.92rem;justify-content:center}
+.tourbox .btn-o{border-color:rgba(255,255,255,.5);color:#fff}
+@media(max-width:720px){.tourbox{flex-direction:column;align-items:stretch}}
+</style>
 </head><body>
 <header class="nav"><div class="wrap"><a class="brand" href="../" aria-label="Walking Tours Kolkata home"><img src="/img/logo-walking-tours-kolkata.png" alt="Walking Tours Kolkata" width="625" height="156"></a><nav class="nav2" id="nav2" aria-label="Main menu">
 <div class="nav2-panel" id="nav2-panel">
@@ -260,7 +298,18 @@ footer a{color:#fff}
 <a class="btn btn-y" href="/#book">Check dates</a>
 <button class="nav2-toggle" type="button" aria-expanded="false" aria-controls="nav2-panel" aria-label="Open menu"><span class="bars" aria-hidden="true"></span><span class="lbl">Menu</span></button>
 </nav></div></header>
-<main><section class="phero"><img src="../img/howrah-bridge-dusk.webp" alt="Howrah Bridge at dusk" width="1400" height="2100"><div class="wrap"><div class="crumbs"><a href="../">Walking Tours Kolkata</a> › <a href="./">Kolkata travel guide</a></div><h1>Kolkata itinerary: 1, 2 or 3 days in the City of Joy</h1><p class="byline">By Saif, local guide · Updated 11 December 2026</p></div></section><section><div class="wrap"><article class="prose"><p>Two to three days is the sweet spot for Kolkata. In three days you can see the colonial heart, the river and the old north, and the city's temples and daily life, without rushing. With one day, focus on the heritage centre around Victoria Memorial and the Maidan. Here's how a local would plan it.</p>
+<main><section class="phero"><img src="../img/howrah-bridge-dusk.webp" alt="Howrah Bridge at dusk" width="1400" height="2100"><div class="wrap"><div class="crumbs"><a href="../">Walking Tours Kolkata</a> › <a href="./">Kolkata travel guide</a></div><h1>Kolkata itinerary: 1, 2 or 3 days in the City of Joy</h1><p class="byline">By Saif, local guide · Updated 11 December 2026</p></div></section><section class="first"><div class="wrap has-aside">
+<aside class="bookbox" aria-label="Book a tour">
+  <div class="bb-name">Private custom tour</div>
+  <p class="bb-price">US$45–90 <small>per person</small></p>
+  <p class="bb-sub">Half or full day, all-inclusive</p>
+  <p class="bb-stars"><b>★★★★★</b> 5.0 on Tripadvisor &amp; Viator</p>
+  <a class="btn btn-y" href="https://wa.me/919339802560?text=Hi%20Saif%2C%20I%20read%20your%20Kolkata%20guide%20and%20I%27d%20like%20a%20private%20tour.%20Date%3A%20%2C%20Group%20size%3A%20%2C%20Interests%3A%20" target="_blank" rel="noopener" data-cta="blog-bookbox-whatsapp"><svg class="ico" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm5.8 14.2c-.2.7-1.4 1.3-2 1.4-.5.1-1.2.1-1.9-.1a17 17 0 0 1-1.8-.7c-3.1-1.3-5.1-4.5-5.3-4.7-.2-.2-1.3-1.7-1.3-3.2s.8-2.3 1.1-2.6c.3-.3.6-.4.8-.4h.6c.2 0 .4 0 .6.5l.9 2.1c.1.2.1.4 0 .6l-.3.5-.4.5c-.1.1-.3.3-.1.6.2.3.8 1.3 1.7 2.1 1.2 1 2.1 1.4 2.4 1.5.3.2.5.1.7-.1l.9-1.1c.2-.3.4-.2.7-.1l2 1c.3.1.5.2.6.3.1.2.1.8-.1 1.5z"/></svg> Ask Saif on WhatsApp</a>
+  <ul><li>Pay in cash on the day</li><li>No advance payment</li><li>Guided personally by Saif</li></ul>
+  <p class="bb-alt"><a href="/private-tour-kolkata/">More about the Private custom tour</a> · <a href="/#prices">All tours</a></p>
+</aside>
+<article class="prose"><p>Two to three days is the sweet spot for Kolkata. In three days you can see the colonial heart, the river and the old north, and the city's temples and daily life, without rushing. With one day, focus on the heritage centre around Victoria Memorial and the Maidan. Here's how a local would plan it.</p>
+<div class="tourbox" data-cta="blog-top"><div><p class="tb-k">Your day, your way</p><p class="tb-t">Plan a private day in Kolkata with Saif</p><p class="tb-x">Tell Saif what you love and he builds a half or full day around it: heritage, the river, markets or food. Just your group, all-inclusive from US$45 per person, pay on the day.</p></div><div class="tb-b"><a class="btn btn-y" href="/private-tour-kolkata/" data-cta="blog-top-tour">See the Private custom tour →</a><a class="btn btn-o" href="https://wa.me/919339802560?text=Hi%20Saif%2C%20I%20read%20your%20Kolkata%20guide%20and%20I%27d%20like%20a%20private%20tour.%20Date%3A%20%2C%20Group%20size%3A%20%2C%20Interests%3A%20" target="_blank" rel="noopener" data-cta="blog-top-whatsapp"><svg class="ico" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm5.8 14.2c-.2.7-1.4 1.3-2 1.4-.5.1-1.2.1-1.9-.1a17 17 0 0 1-1.8-.7c-3.1-1.3-5.1-4.5-5.3-4.7-.2-.2-1.3-1.7-1.3-3.2s.8-2.3 1.1-2.6c.3-.3.6-.4.8-.4h.6c.2 0 .4 0 .6.5l.9 2.1c.1.2.1.4 0 .6l-.3.5-.4.5c-.1.1-.3.3-.1.6.2.3.8 1.3 1.7 2.1 1.2 1 2.1 1.4 2.4 1.5.3.2.5.1.7-.1l.9-1.1c.2-.3.4-.2.7-.1l2 1c.3.1.5.2.6.3.1.2.1.8-.1 1.5z"/></svg> WhatsApp Saif</a></div></div>
 <p><strong>Before you plan:</strong> Victoria Memorial and the Indian Museum are both closed on Mondays (<a target="_blank" rel="noopener" href="https://victoriamemorial-cal.org/visit/index">Victoria Memorial official site</a>). If your trip includes a Monday, make it your river and north Kolkata day. Check the museums' official sites before you go.</p>
 <h2 class="sec">Day 1: Colonial Kolkata and the Maidan</h2>
 <p><strong>Morning: Victoria Memorial.</strong> Arrive when the galleries open at 10 am. The white-marble memorial houses a museum of the city's colonial past and sits in large gardens. Entry for foreign visitors is ₹500 (<a target="_blank" rel="noopener" href="https://victoriamemorial-cal.org/visit/index">official site</a>). Allow about two hours.</p>
@@ -284,6 +333,7 @@ footer a{color:#fff}
 <p><strong>Afternoon: Dakshineswar and Belur Math.</strong> Head north to the riverside Dakshineswar Kali Temple, then cross the river by ferry to Belur Math, headquarters of the Ramakrishna Mission, known for its architecture that blends temple, church and mosque styles. Check ferry and visiting times locally before you set out.</p>
 <p><strong>Evening: New Market.</strong> Shop for textiles, tea and spices at the old covered market near Esplanade, and finish with Kolkata biryani or a kathi roll. Not sure what to bring home? Here is <a href="/blog/what-to-buy-in-kolkata">what to buy in Kolkata</a>.</p>
 <figure><img src="https://images.pexels.com/photos/37269921/pexels-photo-37269921.jpeg?auto=compress&cs=tinysrgb&w=940" srcset="https://images.pexels.com/photos/37269921/pexels-photo-37269921.jpeg?auto=compress&cs=tinysrgb&w=600 600w, https://images.pexels.com/photos/37269921/pexels-photo-37269921.jpeg?auto=compress&cs=tinysrgb&w=940 940w, https://images.pexels.com/photos/37269921/pexels-photo-37269921.jpeg?auto=compress&cs=tinysrgb&w=1260 1260w" sizes="(max-width: 800px) 100vw, 760px" alt="Belur Math on the banks of the Hooghly" loading="lazy" width="1260" height="840" style="aspect-ratio:3/2;object-fit:cover"><figcaption>Belur Math, headquarters of the Ramakrishna Mission · Photo: <a href="https://www.pexels.com/photo/37269921/" target="_blank" rel="noopener">Mr Cool Hitman / Pexels</a></figcaption></figure>
+<p class="stopcta">Short on time? <a href="/private-tour-kolkata/" data-cta="blog-mid">A private day with Saif</a> fits Kolkata's highlights around your plans, from US$45.</p>
 <h2 class="sec">Only one day? A Kolkata highlights itinerary</h2>
 <ol>
 <li>Victoria Memorial at 10 am (not Monday).</li>

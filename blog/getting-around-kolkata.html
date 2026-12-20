@@ -227,6 +227,44 @@ footer a{color:#fff}
 .nav nav a{white-space:nowrap}@media(max-width:1180px){.nav nav{gap:16px;font-size:.88rem}}@media(max-width:1060px){.nav nav a[href="#reviews"]{display:none}}
 </style>
 <link rel="stylesheet" href="/assets/nav2.css">
+<style id="conv2">
+section.first{padding-top:44px}
+.has-aside{display:grid;grid-template-columns:minmax(0,780px) 300px;gap:56px;align-items:start}
+.has-aside>.prose{grid-column:1;grid-row:1}
+.bookbox{grid-column:2;grid-row:1;position:sticky;top:96px;background:var(--card);border:1px solid var(--line);border-radius:var(--r);padding:22px;box-shadow:0 10px 30px rgba(0,0,0,.06)}
+.bookbox .bb-name{font-size:.8rem;text-transform:uppercase;letter-spacing:.08em;color:var(--muted);font-weight:600}
+.bookbox .bb-price{font-family:Fraunces,serif;font-size:1.7rem;font-weight:650;margin:.15em 0 0}
+.bookbox .bb-price small{font-family:Inter,sans-serif;font-size:.85rem;font-weight:500;color:var(--muted)}
+.bookbox .bb-sub{font-size:.88rem;color:var(--muted);margin:.2em 0 .9em}
+.bookbox .bb-stars{font-size:.88rem;margin:0 0 1em}.bookbox .bb-stars b{color:#e8a500;letter-spacing:.05em}
+.bookbox .btn{width:100%;justify-content:center;white-space:normal}
+.bookbox ul{list-style:none;padding:0;margin:1em 0 .6em;font-size:.88rem}
+.bookbox li{padding:.25em 0 .25em 1.4em;position:relative}.bookbox li::before{content:"✓";position:absolute;left:0;color:#1c7a4a;font-weight:700}
+.bookbox .bb-alt{font-size:.82rem;color:var(--muted);margin:.4em 0 0}
+.viator-alt{font-size:.9rem;opacity:.85;margin:.9em 0 0}.viator-alt a{color:inherit}
+.cta-box .viator-alt{opacity:1;color:var(--muted)}
+.minirevs{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin:30px 0 8px}
+.minirevs blockquote{margin:0;background:var(--card);border:1px solid var(--line);border-radius:12px;padding:16px;font-size:.93rem;line-height:1.5}
+.minirevs blockquote b{display:block;color:#e8a500;font-size:.85rem;margin-bottom:.35em}
+.minirevs cite{display:block;font-style:normal;font-size:.78rem;color:var(--muted);margin-top:.6em}.minirevs cite a{color:inherit}
+.revsnap{display:flex;gap:18px;align-items:center;margin:14px 0 0;font-size:.92rem;color:var(--muted)}
+.revsnap img{width:120px;height:90px;object-fit:cover;border-radius:10px;flex:0 0 auto}
+.stopcta{background:#fff7df;border:1px solid #f1dd9f;border-radius:10px;padding:.7em 1em;font-size:.93rem}
+.stopcta a{font-weight:600}
+.howit{counter-reset:s;list-style:none;padding:0;display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin:24px 0}
+.howit li{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:16px 16px 16px 52px;position:relative;font-size:.93rem}
+.howit li::before{counter-increment:s;content:counter(s);position:absolute;left:16px;top:14px;width:26px;height:26px;border-radius:50%;background:var(--yellow);font-weight:700;display:flex;align-items:center;justify-content:center;font-size:.85rem}
+@media(max-width:1060px){.has-aside{display:block}.bookbox{display:none}}
+@media(max-width:720px){.minirevs,.howit{grid-template-columns:1fr}}
+.tourbox{display:flex;gap:18px;align-items:center;background:var(--green);color:#fff;border-radius:16px;padding:20px 22px;margin:26px 0}
+.tourbox .tb-k{font-size:.75rem;text-transform:uppercase;letter-spacing:.09em;color:var(--yellow);font-weight:700;margin:0}
+.tourbox .tb-t{font-family:Fraunces,serif;font-size:1.25rem;font-weight:650;margin:.15em 0 .3em;color:#fff}
+.tourbox p.tb-x{color:#dfe7e1;font-size:.93rem;margin:0}
+.tourbox .tb-b{display:flex;flex-direction:column;gap:8px;flex:0 0 auto}
+.tourbox .btn{padding:.7em 1.1em;font-size:.92rem;justify-content:center}
+.tourbox .btn-o{border-color:rgba(255,255,255,.5);color:#fff}
+@media(max-width:720px){.tourbox{flex-direction:column;align-items:stretch}}
+</style>
 </head><body>
 <header class="nav"><div class="wrap"><a class="brand" href="../" aria-label="Walking Tours Kolkata home"><img src="/img/logo-walking-tours-kolkata.png" alt="Walking Tours Kolkata" width="625" height="156"></a><nav class="nav2" id="nav2" aria-label="Main menu">
 <div class="nav2-panel" id="nav2-panel">
@@ -260,7 +298,18 @@ footer a{color:#fff}
 <a class="btn btn-y" href="/#book">Check dates</a>
 <button class="nav2-toggle" type="button" aria-expanded="false" aria-controls="nav2-panel" aria-label="Open menu"><span class="bars" aria-hidden="true"></span><span class="lbl">Menu</span></button>
 </nav></div></header>
-<main><section class="phero"><img src="../img/chowringhee-metropolitan-building.webp" alt="Yellow taxi and the Metropolitan Building on Chowringhee" width="1400" height="933"><div class="wrap"><div class="crumbs"><a href="../">Walking Tours Kolkata</a> › <a href="./">Kolkata travel guide</a></div><h1>Getting around Kolkata: airport, metro, taxis and ferries</h1><p class="byline">By Saif, local guide · Updated 11 December 2026</p></div></section><section><div class="wrap"><article class="prose"><p>The easiest way to get around Kolkata is a mix of the metro for long distances, app cabs for door-to-door trips, and walking in the compact heritage centre. Since August 2025 the metro reaches the airport, and an underwater line crosses the river to Howrah Station, so the city is easier to navigate than ever.</p>
+<main><section class="phero"><img src="../img/chowringhee-metropolitan-building.webp" alt="Yellow taxi and the Metropolitan Building on Chowringhee" width="1400" height="933"><div class="wrap"><div class="crumbs"><a href="../">Walking Tours Kolkata</a> › <a href="./">Kolkata travel guide</a></div><h1>Getting around Kolkata: airport, metro, taxis and ferries</h1><p class="byline">By Saif, local guide · Updated 11 December 2026</p></div></section><section class="first"><div class="wrap has-aside">
+<aside class="bookbox" aria-label="Book a tour">
+  <div class="bb-name">Heritage &amp; Food Walk</div>
+  <p class="bb-price">From US$45 <small>per person</small></p>
+  <p class="bb-sub">3–5 hours, all-inclusive</p>
+  <p class="bb-stars"><b>★★★★★</b> 5.0 on Tripadvisor &amp; Viator</p>
+  <a class="btn btn-y" href="https://wa.me/919339802560?text=Hi%20Saif%2C%20I%20read%20your%20Kolkata%20guide%20and%20I%27d%20like%20to%20book%20the%20Heritage%20%26%20Food%20Walk.%20Date%3A%20%2C%20Group%20size%3A%20" target="_blank" rel="noopener" data-cta="blog-bookbox-whatsapp"><svg class="ico" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm5.8 14.2c-.2.7-1.4 1.3-2 1.4-.5.1-1.2.1-1.9-.1a17 17 0 0 1-1.8-.7c-3.1-1.3-5.1-4.5-5.3-4.7-.2-.2-1.3-1.7-1.3-3.2s.8-2.3 1.1-2.6c.3-.3.6-.4.8-.4h.6c.2 0 .4 0 .6.5l.9 2.1c.1.2.1.4 0 .6l-.3.5-.4.5c-.1.1-.3.3-.1.6.2.3.8 1.3 1.7 2.1 1.2 1 2.1 1.4 2.4 1.5.3.2.5.1.7-.1l.9-1.1c.2-.3.4-.2.7-.1l2 1c.3.1.5.2.6.3.1.2.1.8-.1 1.5z"/></svg> Ask Saif on WhatsApp</a>
+  <ul><li>Pay in cash on the day</li><li>No advance payment</li><li>Guided personally by Saif</li></ul>
+  <p class="bb-alt"><a href="/heritage-walk-kolkata/">More about the Heritage &amp; Food Walk</a> · <a href="/#prices">All tours</a></p>
+</aside>
+<article class="prose"><p>The easiest way to get around Kolkata is a mix of the metro for long distances, app cabs for door-to-door trips, and walking in the compact heritage centre. Since August 2025 the metro reaches the airport, and an underwater line crosses the river to Howrah Station, so the city is easier to navigate than ever.</p>
+<div class="tourbox" data-cta="blog-top"><div><p class="tb-k">Walk it with a local</p><p class="tb-t">See Kolkata with Saif on the Heritage &amp; Food Walk</p><p class="tb-x">Victoria Memorial, St Paul's Cathedral, chai and street food in one easy half-day. Private, just your group. From US$45 per person, entry tickets included, pay in cash on the day.</p></div><div class="tb-b"><a class="btn btn-y" href="/heritage-walk-kolkata/" data-cta="blog-top-tour">See the Heritage &amp; Food Walk →</a><a class="btn btn-o" href="https://wa.me/919339802560?text=Hi%20Saif%2C%20I%20read%20your%20Kolkata%20guide%20and%20I%27d%20like%20to%20book%20the%20Heritage%20%26%20Food%20Walk.%20Date%3A%20%2C%20Group%20size%3A%20" target="_blank" rel="noopener" data-cta="blog-top-whatsapp"><svg class="ico" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm5.8 14.2c-.2.7-1.4 1.3-2 1.4-.5.1-1.2.1-1.9-.1a17 17 0 0 1-1.8-.7c-3.1-1.3-5.1-4.5-5.3-4.7-.2-.2-1.3-1.7-1.3-3.2s.8-2.3 1.1-2.6c.3-.3.6-.4.8-.4h.6c.2 0 .4 0 .6.5l.9 2.1c.1.2.1.4 0 .6l-.3.5-.4.5c-.1.1-.3.3-.1.6.2.3.8 1.3 1.7 2.1 1.2 1 2.1 1.4 2.4 1.5.3.2.5.1.7-.1l.9-1.1c.2-.3.4-.2.7-.1l2 1c.3.1.5.2.6.3.1.2.1.8-.1 1.5z"/></svg> WhatsApp Saif</a></div></div>
 <h2 class="sec">From the airport to the city</h2>
 <p>Kolkata's Netaji Subhas Chandra Bose International Airport (CCU) is about 15 to 20 km from the city centre. You have three main options.</p>
 <ul>
@@ -321,6 +370,7 @@ footer a{color:#fff}
 <h2 class="sec">Trams</h2>
 <p>Kolkata has Asia's oldest surviving tram network, but it has shrunk to just a couple of routes, reported in 2026 as Gariahat to Esplanade and Esplanade to Shyambazar (<a target="_blank" rel="noopener" href="https://curlytales.com/kolkata/trending/not-out-kolkatas-iconic-tram-service-completes-major-milestone-locals-demand/">Curly Tales</a>). In mid-2026 the state government announced plans to revive and modernise the trams (<a target="_blank" rel="noopener" href="https://theprint.in/india/govt-to-bring-back-ac-trams-in-kolkata-new-route-may-link-dakshineswar-kalighat-temples/2975093/">ThePrint / PTI</a>). A tram ride is a lovely slow way to see the city if one is running during your visit. Check which routes are running during your visit.</p>
 <figure><img src="https://images.pexels.com/photos/38193707/pexels-photo-38193707.jpeg?auto=compress&cs=tinysrgb&w=940" srcset="https://images.pexels.com/photos/38193707/pexels-photo-38193707.jpeg?auto=compress&cs=tinysrgb&w=600 600w, https://images.pexels.com/photos/38193707/pexels-photo-38193707.jpeg?auto=compress&cs=tinysrgb&w=940 940w, https://images.pexels.com/photos/38193707/pexels-photo-38193707.jpeg?auto=compress&cs=tinysrgb&w=1260 1260w" sizes="(max-width: 800px) 100vw, 760px" alt="Vintage Kolkata trams among green trees" loading="lazy" width="1260" height="840" style="aspect-ratio:3/2;object-fit:cover"><figcaption>Two tram routes still run, for now · Photo: <a href="https://www.pexels.com/photo/38193707/" target="_blank" rel="noopener">Subhodip Das / Pexels</a></figcaption></figure>
+<p class="stopcta">Rather see it with a local? On <a href="/heritage-walk-kolkata/" data-cta="blog-mid">Saif's Heritage &amp; Food Walk</a> you cover the highlights, street food included, in one half-day, from US$45.</p>
 <h2 class="sec">Ferries on the Hooghly</h2>
 <p>River ferries are cheap, cool and give you the best views of Howrah Bridge. Useful crossings link Howrah with the Kolkata side, and a ferry also runs between Dakshineswar and Belur Math. Check current routes and timings at the ghat.</p>
 <figure><img src="https://images.pexels.com/photos/30274135/pexels-photo-30274135.jpeg?auto=compress&cs=tinysrgb&w=940" srcset="https://images.pexels.com/photos/30274135/pexels-photo-30274135.jpeg?auto=compress&cs=tinysrgb&w=600 600w, https://images.pexels.com/photos/30274135/pexels-photo-30274135.jpeg?auto=compress&cs=tinysrgb&w=940 940w, https://images.pexels.com/photos/30274135/pexels-photo-30274135.jpeg?auto=compress&cs=tinysrgb&w=1260 1260w" sizes="(max-width: 800px) 100vw, 760px" alt="A ferry on the Hooghly river in Kolkata" loading="lazy" width="1260" height="840" style="aspect-ratio:3/2;object-fit:cover"><figcaption>River ferries are cheap, quick and scenic · Photo: <a href="https://www.pexels.com/photo/30274135/" target="_blank" rel="noopener">Monojit Dutta / Pexels</a></figcaption></figure>
