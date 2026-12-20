@@ -249,6 +249,36 @@ footer a{color:#fff}
 </style>
 <style>.guestshot{display:grid;grid-template-columns:1fr 1fr;gap:18px;align-items:center;margin:26px 0;background:#fff;border:1px solid var(--line);border-radius:16px;overflow:hidden}.guestshot img{display:block;width:100%;height:100%;max-height:420px;object-fit:cover}.guestshot div{padding:4px 22px 18px}.guestshot h2{margin-top:.6em!important}@media(max-width:700px){.guestshot{grid-template-columns:1fr}}</style>
 <link rel="stylesheet" href="/assets/nav2.css">
+<style id="conv1">
+section.first{padding-top:44px}
+.has-aside{display:grid;grid-template-columns:minmax(0,780px) 300px;gap:56px;align-items:start}
+.has-aside>.prose{grid-column:1;grid-row:1}
+.bookbox{grid-column:2;grid-row:1;position:sticky;top:96px;background:var(--card);border:1px solid var(--line);border-radius:var(--r);padding:22px;box-shadow:0 10px 30px rgba(0,0,0,.06)}
+.bookbox .bb-name{font-size:.8rem;text-transform:uppercase;letter-spacing:.08em;color:var(--muted);font-weight:600}
+.bookbox .bb-price{font-family:Fraunces,serif;font-size:1.7rem;font-weight:650;margin:.15em 0 0}
+.bookbox .bb-price small{font-family:Inter,sans-serif;font-size:.85rem;font-weight:500;color:var(--muted)}
+.bookbox .bb-sub{font-size:.88rem;color:var(--muted);margin:.2em 0 .9em}
+.bookbox .bb-stars{font-size:.88rem;margin:0 0 1em}.bookbox .bb-stars b{color:#e8a500;letter-spacing:.05em}
+.bookbox .btn{width:100%;justify-content:center;white-space:normal}
+.bookbox ul{list-style:none;padding:0;margin:1em 0 .6em;font-size:.88rem}
+.bookbox li{padding:.25em 0 .25em 1.4em;position:relative}.bookbox li::before{content:"✓";position:absolute;left:0;color:#1c7a4a;font-weight:700}
+.bookbox .bb-alt{font-size:.82rem;color:var(--muted);margin:.4em 0 0}
+.viator-alt{font-size:.9rem;opacity:.85;margin:.9em 0 0}.viator-alt a{color:inherit}
+.cta-box .viator-alt{opacity:1;color:var(--muted)}
+.minirevs{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin:30px 0 8px}
+.minirevs blockquote{margin:0;background:var(--card);border:1px solid var(--line);border-radius:12px;padding:16px;font-size:.93rem;line-height:1.5}
+.minirevs blockquote b{display:block;color:#e8a500;font-size:.85rem;margin-bottom:.35em}
+.minirevs cite{display:block;font-style:normal;font-size:.78rem;color:var(--muted);margin-top:.6em}.minirevs cite a{color:inherit}
+.revsnap{display:flex;gap:18px;align-items:center;margin:14px 0 0;font-size:.92rem;color:var(--muted)}
+.revsnap img{width:120px;height:90px;object-fit:cover;border-radius:10px;flex:0 0 auto}
+.stopcta{background:#fff7df;border:1px solid #f1dd9f;border-radius:10px;padding:.7em 1em;font-size:.93rem}
+.stopcta a{font-weight:600}
+.howit{counter-reset:s;list-style:none;padding:0;display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin:24px 0}
+.howit li{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:16px 16px 16px 52px;position:relative;font-size:.93rem}
+.howit li::before{counter-increment:s;content:counter(s);position:absolute;left:16px;top:14px;width:26px;height:26px;border-radius:50%;background:var(--yellow);font-weight:700;display:flex;align-items:center;justify-content:center;font-size:.85rem}
+@media(max-width:1060px){.has-aside{display:block}.bookbox{display:none}}
+@media(max-width:720px){.minirevs,.howit{grid-template-columns:1fr}}
+</style>
 </head>
 <body>
 <header class="nav"><div class="wrap">
@@ -293,15 +323,31 @@ footer a{color:#fff}
     <div class="crumbs"><a href="/">Walking Tours Kolkata</a> › Private tours</div>
     <div class="kicker" style="color:var(--yellow)">Half or full day · US$45–90</div>
     <h1>Private tours in Kolkata, built around you</h1>
-    <p class="sub" style="font-size:1.12rem;max-width:640px;opacity:.92">Just your group, your choice of places and a local guide who answers every question honestly.</p>
+    <p class="sub" style="font-size:1.12rem;max-width:640px;opacity:.92">Tell Saif what you love (old Calcutta, the river, street food, markets) and he plans a half or full day around it. Just your group, all-inclusive from US$45 per person, pay on the day.</p>
     <div class="cta-row">
       <a class="btn btn-y" href="https://wa.me/919339802560?text=Hi%20Saif%2C%20I%27d%20like%20a%20private%20tour%20in%20Kolkata.%20Date%3A%20%2C%20Group%20size%3A%20%2C%20Interests%3A%20" target="_blank" rel="noopener"><svg class="ico" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm5.8 14.2c-.2.7-1.4 1.3-2 1.4-.5.1-1.2.1-1.9-.1a17 17 0 0 1-1.8-.7c-3.1-1.3-5.1-4.5-5.3-4.7-.2-.2-1.3-1.7-1.3-3.2s.8-2.3 1.1-2.6c.3-.3.6-.4.8-.4h.6c.2 0 .4 0 .6.5l.9 2.1c.1.2.1.4 0 .6l-.3.5-.4.5c-.1.1-.3.3-.1.6.2.3.8 1.3 1.7 2.1 1.2 1 2.1 1.4 2.4 1.5.3.2.5.1.7-.1l.9-1.1c.2-.3.4-.2.7-.1l2 1c.3.1.5.2.6.3.1.2.1.8-.1 1.5z"/></svg> Book on WhatsApp, pay on the day</a>
       <a class="btn btn-o" href="/#prices">See all tours &amp; prices</a>
     </div>
   </div>
 </section>
-<section><div class="wrap"><div class="prose">
+<section class="first"><div class="wrap has-aside">
+<aside class="bookbox" aria-label="Book this tour">
+  <div class="bb-name">Private custom tour</div>
+  <p class="bb-price">US$45–90 <small>per person</small></p>
+  <p class="bb-sub">Half or full day, all-inclusive</p>
+  <p class="bb-stars"><b>★★★★★</b> 5.0 on Tripadvisor &amp; Viator</p>
+  <a class="btn btn-y" href="https://wa.me/919339802560?text=Hi%20Saif%2C%20I%27d%20like%20a%20private%20tour%20in%20Kolkata.%20Date%3A%20%2C%20Group%20size%3A%20%2C%20Interests%3A%20" target="_blank" rel="noopener" data-cta="bookbox-whatsapp"><svg class="ico" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm5.8 14.2c-.2.7-1.4 1.3-2 1.4-.5.1-1.2.1-1.9-.1a17 17 0 0 1-1.8-.7c-3.1-1.3-5.1-4.5-5.3-4.7-.2-.2-1.3-1.7-1.3-3.2s.8-2.3 1.1-2.6c.3-.3.6-.4.8-.4h.6c.2 0 .4 0 .6.5l.9 2.1c.1.2.1.4 0 .6l-.3.5-.4.5c-.1.1-.3.3-.1.6.2.3.8 1.3 1.7 2.1 1.2 1 2.1 1.4 2.4 1.5.3.2.5.1.7-.1l.9-1.1c.2-.3.4-.2.7-.1l2 1c.3.1.5.2.6.3.1.2.1.8-.1 1.5z"/></svg> Ask Saif on WhatsApp</a>
+  <ul><li>Pay in cash on the day</li><li>No advance payment</li><li>Just your group, guided by Saif</li><li>Entry tickets included</li></ul>
+  <p class="bb-alt">Prefer to pay by card? <a href="https://www.viator.com/tours/Kolkata/Walking-Tour-of-Kolkata-Heritage-and-Food/d4924-5603790P1" target="_blank" rel="noopener">Book on Viator</a></p>
+</aside>
+<div class="prose">
 <p class="lead" style="max-width:none">Your Kolkata, your way. A private half-day or full-day tour with Saif is built around what you want to see, how fast you like to move and what you want to eat. Just your group, an honest local guide, and no rushing to keep up with strangers.</p>
+<h2 style="margin-top:.6em">How it works</h2>
+<ol class="howit">
+<li><strong>Message Saif on WhatsApp</strong> with your dates, group size and what you'd like to see or eat.</li>
+<li><strong>Get a plan and a fixed price.</strong> Saif suggests a route that fits your time and pace, from US$45 per person, all-inclusive.</li>
+<li><strong>Walk, then pay.</strong> Nothing in advance: pay in cash on the day, after you've met Saif.</li>
+</ol>
 <div class="facts"><div><b>Half or full day</b>Your start time</div><div><b>US$45–90</b>Per person</div><div><b>All-inclusive</b>Transfers between stops and entry fees</div><div><b>5% off</b>For groups of 4 or more</div><div><b>English</b>Guided personally by Saif</div></div>
 <figure class="guestshot"><img src="/img/saif-guest-hooghly.webp" alt="Saif with a guest at a ghat on the Hooghly river during a private tour in Kolkata" width="900" height="675" loading="lazy" decoding="async"><div><h2>Just your group and your guide</h2><p>That's Saif with a guest at a ghat on the Hooghly river. On a private tour there are no strangers to keep up with: you set the pace, stop for photos and chai when you like, and ask him anything about the city.</p></div></figure>
 <h2>Ideas to build your day around</h2>

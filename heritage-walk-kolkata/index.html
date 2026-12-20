@@ -228,6 +228,36 @@ footer a{color:#fff}
 </style>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "TouristTrip", "name": "Heritage Walk in Kolkata", "description": "A 3 to 5 hour private heritage walk: Victoria Memorial, St Paul's Cathedral, Nandan and the Indian Museum, with chai and a homemade mango lassi.", "url": "https://walkingtourskolkata.com/heritage-walk-kolkata/", "touristType": ["International travellers", "Families", "Solo travellers"], "provider": {"@type": "TravelAgency", "name": "Walking Tours Kolkata", "url": "https://walkingtourskolkata.com/", "telephone": "+91-77979-48695", "email": "walkingtourskolkata@gmail.com"}, "offers": {"@type": "Offer", "price": "45", "priceCurrency": "USD", "availability": "https://schema.org/InStock", "url": "https://walkingtourskolkata.com/heritage-walk-kolkata/", "description": "Per person, all-inclusive, entry tickets included. 5% off for groups of 4 or more. Pay in cash on the day when booked directly."}, "itinerary": {"@type": "ItemList", "itemListElement": [{"@type": "ListItem", "position": 1, "item": {"@type": "TouristAttraction", "name": "Victoria Memorial"}}, {"@type": "ListItem", "position": 2, "item": {"@type": "TouristAttraction", "name": "St Paul's Cathedral"}}, {"@type": "ListItem", "position": 3, "item": {"@type": "TouristAttraction", "name": "Nandan"}}, {"@type": "ListItem", "position": 4, "item": {"@type": "TouristAttraction", "name": "Indian Museum"}}]}}</script>
 <link rel="stylesheet" href="/assets/nav2.css">
+<style id="conv1">
+section.first{padding-top:44px}
+.has-aside{display:grid;grid-template-columns:minmax(0,780px) 300px;gap:56px;align-items:start}
+.has-aside>.prose{grid-column:1;grid-row:1}
+.bookbox{grid-column:2;grid-row:1;position:sticky;top:96px;background:var(--card);border:1px solid var(--line);border-radius:var(--r);padding:22px;box-shadow:0 10px 30px rgba(0,0,0,.06)}
+.bookbox .bb-name{font-size:.8rem;text-transform:uppercase;letter-spacing:.08em;color:var(--muted);font-weight:600}
+.bookbox .bb-price{font-family:Fraunces,serif;font-size:1.7rem;font-weight:650;margin:.15em 0 0}
+.bookbox .bb-price small{font-family:Inter,sans-serif;font-size:.85rem;font-weight:500;color:var(--muted)}
+.bookbox .bb-sub{font-size:.88rem;color:var(--muted);margin:.2em 0 .9em}
+.bookbox .bb-stars{font-size:.88rem;margin:0 0 1em}.bookbox .bb-stars b{color:#e8a500;letter-spacing:.05em}
+.bookbox .btn{width:100%;justify-content:center;white-space:normal}
+.bookbox ul{list-style:none;padding:0;margin:1em 0 .6em;font-size:.88rem}
+.bookbox li{padding:.25em 0 .25em 1.4em;position:relative}.bookbox li::before{content:"✓";position:absolute;left:0;color:#1c7a4a;font-weight:700}
+.bookbox .bb-alt{font-size:.82rem;color:var(--muted);margin:.4em 0 0}
+.viator-alt{font-size:.9rem;opacity:.85;margin:.9em 0 0}.viator-alt a{color:inherit}
+.cta-box .viator-alt{opacity:1;color:var(--muted)}
+.minirevs{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin:30px 0 8px}
+.minirevs blockquote{margin:0;background:var(--card);border:1px solid var(--line);border-radius:12px;padding:16px;font-size:.93rem;line-height:1.5}
+.minirevs blockquote b{display:block;color:#e8a500;font-size:.85rem;margin-bottom:.35em}
+.minirevs cite{display:block;font-style:normal;font-size:.78rem;color:var(--muted);margin-top:.6em}.minirevs cite a{color:inherit}
+.revsnap{display:flex;gap:18px;align-items:center;margin:14px 0 0;font-size:.92rem;color:var(--muted)}
+.revsnap img{width:120px;height:90px;object-fit:cover;border-radius:10px;flex:0 0 auto}
+.stopcta{background:#fff7df;border:1px solid #f1dd9f;border-radius:10px;padding:.7em 1em;font-size:.93rem}
+.stopcta a{font-weight:600}
+.howit{counter-reset:s;list-style:none;padding:0;display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin:24px 0}
+.howit li{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:16px 16px 16px 52px;position:relative;font-size:.93rem}
+.howit li::before{counter-increment:s;content:counter(s);position:absolute;left:16px;top:14px;width:26px;height:26px;border-radius:50%;background:var(--yellow);font-weight:700;display:flex;align-items:center;justify-content:center;font-size:.85rem}
+@media(max-width:1060px){.has-aside{display:block}.bookbox{display:none}}
+@media(max-width:720px){.minirevs,.howit{grid-template-columns:1fr}}
+</style>
 </head>
 <body>
 <header class="nav"><div class="wrap">
@@ -275,11 +305,21 @@ footer a{color:#fff}
     <div class="stars"><b>★★★★★</b><span>5.0 on Viator &amp; Tripadvisor</span><span class="dot">•</span><span>Private, just your group</span><span class="dot">•</span><span>From US$45, all-inclusive</span></div>
     <div class="cta-row">
       <a class="btn btn-y" href="https://wa.me/919339802560?text=Hi%20Saif%2C%20I%20found%20you%20on%20your%20website.%20I%27d%20like%20to%20book%20the%20heritage%20walk." target="_blank" rel="noopener"><svg class="ico" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm5.8 14.2c-.2.7-1.4 1.3-2 1.4-.5.1-1.2.1-1.9-.1a17 17 0 0 1-1.8-.7c-3.1-1.3-5.1-4.5-5.3-4.7-.2-.2-1.3-1.7-1.3-3.2s.8-2.3 1.1-2.6c.3-.3.6-.4.8-.4h.6c.2 0 .4 0 .6.5l.9 2.1c.1.2.1.4 0 .6l-.3.5-.4.5c-.1.1-.3.3-.1.6.2.3.8 1.3 1.7 2.1 1.2 1 2.1 1.4 2.4 1.5.3.2.5.1.7-.1l.9-1.1c.2-.3.4-.2.7-.1l2 1c.3.1.5.2.6.3.1.2.1.8-.1 1.5z"/></svg>Ask Saif on WhatsApp</a>
-      <a class="btn btn-o" href="https://www.viator.com/tours/Kolkata/Walking-Tour-of-Kolkata-Heritage-and-Food/d4924-5603790P1" target="_blank" rel="noopener">Check dates on Viator</a>
     </div>
+    <p class="viator-alt">Prefer to pay by card? <a href="https://www.viator.com/tours/Kolkata/Walking-Tour-of-Kolkata-Heritage-and-Food/d4924-5603790P1" target="_blank" rel="noopener">Book on Viator</a> (free cancellation up to 24 hours before).</p>
   </div>
 </section>
-<section><div class="wrap"><div class="prose">
+<section class="first"><div class="wrap has-aside">
+<aside class="bookbox" aria-label="Book this tour">
+  <div class="bb-name">Heritage &amp; Food Walk</div>
+  <p class="bb-price">From US$45 <small>per person</small></p>
+  <p class="bb-sub">3–5 hours, all-inclusive</p>
+  <p class="bb-stars"><b>★★★★★</b> 5.0 on Tripadvisor &amp; Viator</p>
+  <a class="btn btn-y" href="https://wa.me/919339802560?text=Hi%20Saif%2C%20I%20found%20you%20on%20your%20website.%20I%27d%20like%20to%20book%20the%20heritage%20walk." target="_blank" rel="noopener" data-cta="bookbox-whatsapp"><svg class="ico" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm5.8 14.2c-.2.7-1.4 1.3-2 1.4-.5.1-1.2.1-1.9-.1a17 17 0 0 1-1.8-.7c-3.1-1.3-5.1-4.5-5.3-4.7-.2-.2-1.3-1.7-1.3-3.2s.8-2.3 1.1-2.6c.3-.3.6-.4.8-.4h.6c.2 0 .4 0 .6.5l.9 2.1c.1.2.1.4 0 .6l-.3.5-.4.5c-.1.1-.3.3-.1.6.2.3.8 1.3 1.7 2.1 1.2 1 2.1 1.4 2.4 1.5.3.2.5.1.7-.1l.9-1.1c.2-.3.4-.2.7-.1l2 1c.3.1.5.2.6.3.1.2.1.8-.1 1.5z"/></svg> Ask Saif on WhatsApp</a>
+  <ul><li>Pay in cash on the day</li><li>No advance payment</li><li>Just your group, guided by Saif</li><li>Entry tickets included</li></ul>
+  <p class="bb-alt">Prefer to pay by card? <a href="https://www.viator.com/tours/Kolkata/Walking-Tour-of-Kolkata-Heritage-and-Food/d4924-5603790P1" target="_blank" rel="noopener">Book on Viator</a></p>
+</aside>
+<div class="prose">
 
 <p class="lead" style="max-width:none">A heritage walk is the best way to understand Kolkata. In one half-day you cross the heart of what was once the capital of British India, from a marble memorial to India's oldest museum, with chai and street life in between. This is the route Saif walks with guests, stop by stop.</p>
 <div class="facts">
@@ -288,11 +328,19 @@ footer a{color:#fff}
   <div><b>Esplanade, gate 5</b>Or <a href="/kolkata-airport-pickup/">airport pickup</a></div>
   <div><b>5.0 rating</b>Viator &amp; Tripadvisor</div>
 </div>
+<div class="minirevs" aria-label="Guest reviews">
+<blockquote><b>★★★★★</b>"I was looking for a guide but got a friend instead."<cite><a href="https://www.tripadvisor.in/AttractionProductReview-g304558-d33707531-Walking_Tour_of_Kolkata_Heritage_and_Food-Kolkata_Calcutta_Kolkata_District_West_B.html" target="_blank" rel="noopener">Tripadvisor reviewer · October 2026</a></cite></blockquote>
+<blockquote><b>★★★★★</b>"...how nice Saif is, how safe we felt with him and how honest he is."<cite><a href="https://www.tripadvisor.in/AttractionProductReview-g304558-d33707531-Walking_Tour_of_Kolkata_Heritage_and_Food-Kolkata_Calcutta_Kolkata_District_West_B.html" target="_blank" rel="noopener">Tripadvisor reviewer · October 2026</a></cite></blockquote>
+<blockquote><b>★★★★★</b>"Saif is a very thoughtful guide who took my interests into account."<cite><a href="https://www.tripadvisor.in/AttractionProductReview-g304558-d33707531-Walking_Tour_of_Kolkata_Heritage_and_Food-Kolkata_Calcutta_Kolkata_District_West_B.html" target="_blank" rel="noopener">Tripadvisor reviewer · October 2026</a></cite></blockquote>
+</div>
+<p class="revsnap"><img src="/img/saif-guests-eco-park-taj.webp" alt="Saif with two guests at the Taj Mahal replica in Eco Park, Kolkata" width="900" height="600" loading="lazy" decoding="async"><span>That's Saif with guests in Eco Park. Every walk is guided by him personally. <a href="https://www.instagram.com/walkingtourskolkata/" target="_blank" rel="noopener">See more guests on Instagram</a>.</span></p>
 
 <h2>1. Victoria Memorial Hall</h2>
 <figure><img src="../img/victoria-memorial-fountain.webp" alt="Victoria Memorial Hall, Kolkata, on a heritage walk" loading="lazy" width="1400" height="1050"><figcaption>Victoria Memorial Hall and its gardens</figcaption></figure>
 <p>Kolkata's most famous building was completed in 1921 in white Makrana marble, the same stone as the Taj Mahal. It was built as a memorial to Queen Victoria, and today it's a museum of the city's colonial past set in large, peaceful gardens. Saif uses it to tell the story of how a trading post on the Hooghly river grew into the capital of British India, and what that meant for the people who lived here. Back then the city was called Calcutta; here is <a href="/blog/calcutta-vs-kolkata">why Calcutta changed its name to Kolkata</a> in 2001.</p>
 <p><strong>Time:</strong> about 2 hours. <strong>Entry:</strong> included in the price.</p>
+
+<p class="stopcta">Want to see Victoria Memorial with Saif? <a href="https://wa.me/919339802560?text=Hi%20Saif%2C%20I%20found%20you%20on%20your%20website.%20I%27d%20like%20to%20book%20the%20heritage%20walk." target="_blank" rel="noopener" data-cta="stop-whatsapp">Ask about dates on WhatsApp →</a></p>
 
 <h2>2. St Paul's Cathedral</h2>
 <figure><img src="../img/st-pauls-cathedral.webp" alt="St Paul's Cathedral, Kolkata" loading="lazy" width="1400" height="932"><figcaption>St Paul's Cathedral, consecrated in 1847</figcaption></figure>
@@ -304,10 +352,14 @@ footer a{color:#fff}
 <p>Nandan is the West Bengal Film Centre, a meeting point for students, writers and film lovers in a city famous for its cinema and literature. Here you slow down: chai like a local, and the homemade mango lassi Saif brings for every guest.</p>
 <p><strong>Time:</strong> about 40 minutes.</p>
 
+<p class="stopcta">Chai and mango lassi are on Saif. <a href="https://wa.me/919339802560?text=Hi%20Saif%2C%20I%20found%20you%20on%20your%20website.%20I%27d%20like%20to%20book%20the%20heritage%20walk." target="_blank" rel="noopener" data-cta="stop-whatsapp">Check if your date is free →</a></p>
+
 <h2>4. Chowringhee and the Indian Museum</h2>
 <figure><img src="../img/chowringhee-metropolitan-building.webp" alt="Metropolitan Building on Chowringhee, Kolkata" loading="lazy" width="1400" height="933"><figcaption>Chowringhee's colonial buildings, on the way to the Indian Museum</figcaption></figure>
 <p>Chowringhee was Kolkata's grand avenue, and its old buildings still line the road. The walk ends at the Indian Museum, founded in 1814, the oldest museum in India. Inside are fossils, ancient sculpture, the carved railings of the Bharhut stupa and an Egyptian mummy. Saif picks out the pieces worth your time so you don't get lost in the galleries.</p>
 <p><strong>Time:</strong> about 1 hour. <strong>Entry:</strong> included in the price.</p>
+
+<p class="stopcta">All four stops, entry tickets included, from US$45. <a href="https://wa.me/919339802560?text=Hi%20Saif%2C%20I%20found%20you%20on%20your%20website.%20I%27d%20like%20to%20book%20the%20heritage%20walk." target="_blank" rel="noopener" data-cta="stop-whatsapp">Book on WhatsApp, pay on the day →</a></p>
 
 <h2>What's included</h2>
 <ul>
@@ -342,8 +394,8 @@ footer a{color:#fff}
   <p class="scarce"><b>One private group at a time.</b> Saif guides every walk himself, so each date and time can only be booked once. Message early to hold yours.</p>
   <div class="cta-row">
     <a class="btn btn-y" href="https://wa.me/919339802560?text=Hi%20Saif%2C%20I%20found%20you%20on%20your%20website.%20I%27d%20like%20to%20book%20the%20heritage%20walk." target="_blank" rel="noopener"><svg class="ico" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm5.8 14.2c-.2.7-1.4 1.3-2 1.4-.5.1-1.2.1-1.9-.1a17 17 0 0 1-1.8-.7c-3.1-1.3-5.1-4.5-5.3-4.7-.2-.2-1.3-1.7-1.3-3.2s.8-2.3 1.1-2.6c.3-.3.6-.4.8-.4h.6c.2 0 .4 0 .6.5l.9 2.1c.1.2.1.4 0 .6l-.3.5-.4.5c-.1.1-.3.3-.1.6.2.3.8 1.3 1.7 2.1 1.2 1 2.1 1.4 2.4 1.5.3.2.5.1.7-.1l.9-1.1c.2-.3.4-.2.7-.1l2 1c.3.1.5.2.6.3.1.2.1.8-.1 1.5z"/></svg>Message Saif on WhatsApp</a>
-    <a class="btn btn-o" href="https://www.viator.com/tours/Kolkata/Walking-Tour-of-Kolkata-Heritage-and-Food/d4924-5603790P1" target="_blank" rel="noopener">Check dates on Viator</a>
   </div>
+    <p class="viator-alt">Prefer to pay by card? <a href="https://www.viator.com/tours/Kolkata/Walking-Tour-of-Kolkata-Heritage-and-Food/d4924-5603790P1" target="_blank" rel="noopener">Book on Viator</a> (free cancellation up to 24 hours before).</p>
   <p class="cta-alt">Viator price (from about US$30) does not include entry tickets: ₹500 each at Victoria Memorial and the Indian Museum. Booking direct with Saif is all-inclusive from US$45, paid in cash on the day. Prefer email? Write to <a href="mailto:walkingtourskolkata@gmail.com?subject=Kolkata%20walk%20enquiry&body=Date%3A%0AGroup%20size%3A%0AWhich%20walk%3A%0AQuestions%3A">walkingtourskolkata@gmail.com</a>. Want your own route? <a href="/private-tour-kolkata/">Customise your walk</a>.</p>
 </div>
 <h2>Questions</h2>

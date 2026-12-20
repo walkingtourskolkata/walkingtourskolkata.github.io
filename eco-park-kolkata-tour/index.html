@@ -248,6 +248,36 @@ footer a{color:#fff}
 </style>
 <style>.ecogal{display:grid;grid-template-columns:repeat(2,1fr);gap:12px;margin:14px 0 8px}.ecogal figure{margin:0!important;border-radius:14px;overflow:hidden;background:#eee}.ecogal img{display:block;width:100%;height:auto;aspect-ratio:4/3;object-fit:cover}.ecogal figcaption{font-size:.85rem;color:var(--muted);padding:6px 4px}@media(max-width:560px){.ecogal{grid-template-columns:1fr}}.credits{font-size:.78rem;color:var(--muted);margin-top:2em;line-height:1.5}</style>
 <link rel="stylesheet" href="/assets/nav2.css">
+<style id="conv1">
+section.first{padding-top:44px}
+.has-aside{display:grid;grid-template-columns:minmax(0,780px) 300px;gap:56px;align-items:start}
+.has-aside>.prose{grid-column:1;grid-row:1}
+.bookbox{grid-column:2;grid-row:1;position:sticky;top:96px;background:var(--card);border:1px solid var(--line);border-radius:var(--r);padding:22px;box-shadow:0 10px 30px rgba(0,0,0,.06)}
+.bookbox .bb-name{font-size:.8rem;text-transform:uppercase;letter-spacing:.08em;color:var(--muted);font-weight:600}
+.bookbox .bb-price{font-family:Fraunces,serif;font-size:1.7rem;font-weight:650;margin:.15em 0 0}
+.bookbox .bb-price small{font-family:Inter,sans-serif;font-size:.85rem;font-weight:500;color:var(--muted)}
+.bookbox .bb-sub{font-size:.88rem;color:var(--muted);margin:.2em 0 .9em}
+.bookbox .bb-stars{font-size:.88rem;margin:0 0 1em}.bookbox .bb-stars b{color:#e8a500;letter-spacing:.05em}
+.bookbox .btn{width:100%;justify-content:center;white-space:normal}
+.bookbox ul{list-style:none;padding:0;margin:1em 0 .6em;font-size:.88rem}
+.bookbox li{padding:.25em 0 .25em 1.4em;position:relative}.bookbox li::before{content:"✓";position:absolute;left:0;color:#1c7a4a;font-weight:700}
+.bookbox .bb-alt{font-size:.82rem;color:var(--muted);margin:.4em 0 0}
+.viator-alt{font-size:.9rem;opacity:.85;margin:.9em 0 0}.viator-alt a{color:inherit}
+.cta-box .viator-alt{opacity:1;color:var(--muted)}
+.minirevs{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin:30px 0 8px}
+.minirevs blockquote{margin:0;background:var(--card);border:1px solid var(--line);border-radius:12px;padding:16px;font-size:.93rem;line-height:1.5}
+.minirevs blockquote b{display:block;color:#e8a500;font-size:.85rem;margin-bottom:.35em}
+.minirevs cite{display:block;font-style:normal;font-size:.78rem;color:var(--muted);margin-top:.6em}.minirevs cite a{color:inherit}
+.revsnap{display:flex;gap:18px;align-items:center;margin:14px 0 0;font-size:.92rem;color:var(--muted)}
+.revsnap img{width:120px;height:90px;object-fit:cover;border-radius:10px;flex:0 0 auto}
+.stopcta{background:#fff7df;border:1px solid #f1dd9f;border-radius:10px;padding:.7em 1em;font-size:.93rem}
+.stopcta a{font-weight:600}
+.howit{counter-reset:s;list-style:none;padding:0;display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin:24px 0}
+.howit li{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:16px 16px 16px 52px;position:relative;font-size:.93rem}
+.howit li::before{counter-increment:s;content:counter(s);position:absolute;left:16px;top:14px;width:26px;height:26px;border-radius:50%;background:var(--yellow);font-weight:700;display:flex;align-items:center;justify-content:center;font-size:.85rem}
+@media(max-width:1060px){.has-aside{display:block}.bookbox{display:none}}
+@media(max-width:720px){.minirevs,.howit{grid-template-columns:1fr}}
+</style>
 </head>
 <body>
 <header class="nav"><div class="wrap">
@@ -299,9 +329,25 @@ footer a{color:#fff}
     </div>
   </div>
 </section>
-<section><div class="wrap"><div class="prose">
+<section class="first"><div class="wrap has-aside">
+<aside class="bookbox" aria-label="Book this tour">
+  <div class="bb-name">Eco Park &amp; Biswa Bangla</div>
+  <p class="bb-price">From US$35 <small>per person</small></p>
+  <p class="bb-sub">3–4 hours, all-inclusive</p>
+  <p class="bb-stars"><b>★★★★★</b> 5.0 on Tripadvisor &amp; Viator</p>
+  <a class="btn btn-y" href="https://wa.me/919339802560?text=Hi%20Saif%2C%20I%27d%20like%20to%20book%20the%20Eco%20Park%20and%20Biswa%20Bangla%20tour.%20Date%3A%20%2C%20Group%20size%3A%20" target="_blank" rel="noopener" data-cta="bookbox-whatsapp"><svg class="ico" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm5.8 14.2c-.2.7-1.4 1.3-2 1.4-.5.1-1.2.1-1.9-.1a17 17 0 0 1-1.8-.7c-3.1-1.3-5.1-4.5-5.3-4.7-.2-.2-1.3-1.7-1.3-3.2s.8-2.3 1.1-2.6c.3-.3.6-.4.8-.4h.6c.2 0 .4 0 .6.5l.9 2.1c.1.2.1.4 0 .6l-.3.5-.4.5c-.1.1-.3.3-.1.6.2.3.8 1.3 1.7 2.1 1.2 1 2.1 1.4 2.4 1.5.3.2.5.1.7-.1l.9-1.1c.2-.3.4-.2.7-.1l2 1c.3.1.5.2.6.3.1.2.1.8-.1 1.5z"/></svg> Ask Saif on WhatsApp</a>
+  <ul><li>Pay in cash on the day</li><li>No advance payment</li><li>Just your group, guided by Saif</li><li>Entry tickets included</li></ul>
+  <p class="bb-alt">Prefer to pay by card? <a href="https://www.viator.com/tours/Kolkata/Walking-Tour-of-Kolkata-Heritage-and-Food/d4924-5603790P1" target="_blank" rel="noopener">Book on Viator</a></p>
+</aside>
+<div class="prose">
 <p class="lead" style="max-width:none">See a completely different Kolkata. This 3 to 4 hour tour takes you to New Town, the planned city on Kolkata's eastern edge, to explore Eco Park, the city's biggest urban park with its lake and themed gardens, and the Biswa Bangla Gate, the ring-shaped landmark over the main road.</p>
 <div class="facts"><div><b>3–4 hours</b>New Town</div><div><b>from US$35</b>Per person</div><div><b>All-inclusive</b>Transfers between stops and entry fees</div><div><b>5% off</b>For groups of 4 or more</div><div><b>English</b>Guided personally by Saif</div></div>
+<div class="minirevs" aria-label="Guest reviews">
+<blockquote><b>★★★★★</b>"I was looking for a guide but got a friend instead."<cite><a href="https://www.tripadvisor.in/AttractionProductReview-g304558-d33707531-Walking_Tour_of_Kolkata_Heritage_and_Food-Kolkata_Calcutta_Kolkata_District_West_B.html" target="_blank" rel="noopener">Tripadvisor reviewer · October 2026</a></cite></blockquote>
+<blockquote><b>★★★★★</b>"...how nice Saif is, how safe we felt with him and how honest he is."<cite><a href="https://www.tripadvisor.in/AttractionProductReview-g304558-d33707531-Walking_Tour_of_Kolkata_Heritage_and_Food-Kolkata_Calcutta_Kolkata_District_West_B.html" target="_blank" rel="noopener">Tripadvisor reviewer · October 2026</a></cite></blockquote>
+<blockquote><b>★★★★★</b>"Saif is a very thoughtful guide who took my interests into account."<cite><a href="https://www.tripadvisor.in/AttractionProductReview-g304558-d33707531-Walking_Tour_of_Kolkata_Heritage_and_Food-Kolkata_Calcutta_Kolkata_District_West_B.html" target="_blank" rel="noopener">Tripadvisor reviewer · October 2026</a></cite></blockquote>
+</div>
+<p class="revsnap"><img src="/img/saif-guests-eco-park-taj.webp" alt="Saif with two guests at the Taj Mahal replica in Eco Park, Kolkata" width="900" height="600" loading="lazy" decoding="async"><span>That's Saif with guests in Eco Park. Every walk is guided by him personally. <a href="https://www.instagram.com/walkingtourskolkata/" target="_blank" rel="noopener">See more guests on Instagram</a>.</span></p>
 <h2>What you'll see</h2>
 <ul>
 <li><strong>Eco Park (Prakriti Tirtha).</strong> Kolkata's largest urban park, spread over about 480 acres around a 100-acre lake with an island. Themed areas include Bengal Village, replicas of the Seven Wonders of the World, a fruit garden and a butterfly garden. A calm break from the city's crowds.</li>
