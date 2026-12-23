@@ -278,3 +278,15 @@ footer a:hover{color:var(--yellow)}
 .vt:not(.vt-line):hover,a:hover .vt:not(.vt-line){background:#174232!important}
 .btn-g{background:#1f5a43!important}
 .btn-g:hover{background:#174232!important}
+
+/* Colour rule: yellow = book, green = tours and booking, dark blue = information */
+:root{--navy:#0b3553;--go:#1f5a43}
+.trustbar{background:var(--navy)!important}
+.news-box,.mapdl{background-color:var(--navy)!important}
+.news-box{background-image:none!important}
+.mapdl-img span{background:rgba(11,53,83,.9)!important}
+.mapdl p,.mapdl li,.mapdl .fine{color:#e6eff6!important}
+.compare tr:first-child th:not([scope=row]),.prose table:not(.glance) tr:first-child th:not([scope=row]){background:var(--navy)!important;color:#fff!important;border-color:#24506f!important}
+.mfilter button[aria-pressed=true]{background:var(--navy)!important;border-color:var(--navy)!important;color:#fff!important}
+.vt-line{color:var(--go)!important;border-color:var(--go)!important}
+a:hover .vt-line,.vt-line:hover{background:var(--go)!important;color:#fff!important}
