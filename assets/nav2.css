@@ -264,3 +264,11 @@ footer a:hover{color:var(--yellow)}
 /* ---------- 12. Motion preference ---------- */
 @media(prefers-reduced-motion:reduce){*,*::before,*::after{transition:none!important;scroll-behavior:auto!important}.card:hover img,.tcard:hover img{transform:none}}
 @media(max-width:700px){.crumbs{padding:0 .9em;font-size:.82rem}.crumbs a{padding:8px 0}}
+/* Readability fixes, 23 Dec 2026: light text inside dark green boxes, dark text on yellow and WhatsApp-green buttons */
+.cta-box p,.cta-box li,.cta-box .cta-alt,.cta-box .viator-alt,.prose .cta-box p,.prose .cta-box li{color:#eef4f0!important;opacity:1!important}
+.cta-box .cta-h,.prose .cta-box .cta-h,.cta-box h2,.cta-box h3{color:#fff!important}
+.cta-box p a:not(.btn),.prose .cta-box p a:not(.btn){color:#ffd566!important}
+.prose .btn-y,.prose a.btn-y,.btn-y,.btn-y small{color:#14201a!important}
+.cta-box .btn-o[href*="wa.me"],.btn-wa,.prose .btn-wa,.btn-wa small{color:#08301a!important}
+.cta-box p.scarce,.prose .cta-box p.scarce{color:#2d3531!important}.cta-box p.scarce b{color:#7a4f00!important}
+.res b[style*="224, 168, 0"],.res b[style*="e0a800" i]{color:#8a6400!important}
