@@ -132,3 +132,4 @@ summary{padding:18px 36px 18px 0;font-size:1.1rem}summary::after{color:var(--gre
 .phero .btn-o{border-color:var(--green)!important;color:var(--green)!important}.phero .btn-o:hover{background:#fff}
 .phero .crumbs a{color:var(--green)!important}
 .stopcta{background:var(--mist);border:0;border-radius:var(--r)}
+.r-why{padding-bottom:0}.r-why .cols{columns:2;column-gap:60px}.r-why p{margin:0 0 1em;break-inside:avoid}@media(max-width:900px){.r-why{padding-bottom:0}.r-why .cols{columns:1}}
