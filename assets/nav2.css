@@ -272,3 +272,9 @@ footer a:hover{color:var(--yellow)}
 .cta-box .btn-o[href*="wa.me"],.btn-wa,.prose .btn-wa,.btn-wa small{color:#08301a!important}
 .cta-box p.scarce,.prose .cta-box p.scarce{color:#2d3531!important}.cta-box p.scarce b{color:#7a4f00!important}
 .res b[style*="224, 168, 0"],.res b[style*="e0a800" i]{color:#8a6400!important}
+
+/* View tour buttons: clearer green, so they do not read as black */
+.vt:not(.vt-line){background:#1f5a43!important}
+.vt:not(.vt-line):hover,a:hover .vt:not(.vt-line){background:#174232!important}
+.btn-g{background:#1f5a43!important}
+.btn-g:hover{background:#174232!important}
