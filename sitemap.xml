@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url><loc>https://walkingtourskolkata.com/</loc><lastmod>2026-12-23</lastmod></url>
   <url><loc>https://walkingtourskolkata.com/heritage-walk-kolkata/</loc><lastmod>2026-12-14</lastmod></url>
   <url><loc>https://walkingtourskolkata.com/kolkata-tour-guide/</loc><lastmod>2026-12-14</lastmod></url>
@@ -39,7 +39,7 @@
   <url><loc>https://walkingtourskolkata.com/blog/what-to-buy-in-kolkata</loc><lastmod>2026-12-10</lastmod></url>
   <url><loc>https://walkingtourskolkata.com/blog/mullick-ghat-flower-market</loc><lastmod>2026-12-10</lastmod></url>
   <url><loc>https://walkingtourskolkata.com/blog/kolkata-in-december</loc><lastmod>2026-12-10</lastmod></url>
-  <url><loc>https://walkingtourskolkata.com/blog/things-to-do-in-kolkata</loc><lastmod>2026-12-23</lastmod></url>
+  <url><loc>https://walkingtourskolkata.com/blog/things-to-do-in-kolkata</loc><lastmod>2026-12-23</lastmod><image:image><image:loc>https://walkingtourskolkata.com/img/og-things-to-do-in-kolkata.jpg</image:loc></image:image><image:image><image:loc>https://walkingtourskolkata.com/img/victoria-memorial-taxis-1400.webp</image:loc></image:image><image:image><image:loc>https://walkingtourskolkata.com/img/st-pauls-cathedral.webp</image:loc></image:image><image:image><image:loc>https://walkingtourskolkata.com/img/chowringhee-metropolitan-building.webp</image:loc></image:image><image:image><image:loc>https://walkingtourskolkata.com/img/howrah-bridge-dusk.webp</image:loc></image:image><image:image><image:loc>https://walkingtourskolkata.com/img/hooghly-river-prayer.webp</image:loc></image:image><image:image><image:loc>https://walkingtourskolkata.com/img/old-kolkata-lane.webp</image:loc></image:image><image:image><image:loc>https://walkingtourskolkata.com/img/kolkata-chai-stall.webp</image:loc></image:image><image:image><image:loc>https://walkingtourskolkata.com/img/saif-guests-eco-park-taj.webp</image:loc></image:image></url>
   <url><loc>https://walkingtourskolkata.com/blog/self-guided-walking-tour-kolkata</loc><lastmod>2026-12-21</lastmod></url>
   <url><loc>https://walkingtourskolkata.com/blog/things-to-know-before-visiting-kolkata</loc><lastmod>2026-12-21</lastmod></url>
   <url><loc>https://walkingtourskolkata.com/blog/kumartuli-kolkata</loc><lastmod>2026-12-21</lastmod></url>
