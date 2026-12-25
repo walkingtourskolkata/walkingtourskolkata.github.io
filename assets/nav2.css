@@ -329,3 +329,8 @@ footer .wrap.ft{display:grid;grid-template-columns:1.5fr 1fr 1.15fr 1.2fr;gap:28
 h2[id],.cta-box[id]{scroll-margin-top:92px}
 .ft-lang{display:inline-flex;flex-wrap:wrap;gap:4px 14px}
 /* end language */
+
+/* free question box on guides */
+.askfree{background:#fff;border:1px solid var(--line,#e7e1d5);border-left:5px solid #25d366;border-radius:14px;padding:20px 22px;margin:34px 0}
+.askfree p{margin:0 0 .7em}.askfree .af-k{font-family:Fraunces,Georgia,serif;font-weight:650;font-size:1.25rem;line-height:1.25;margin-bottom:.35em}
+.askfree .af-n{font-size:.9rem;color:#5b655f}.askfree .af-b{background:#0b3553;color:#fff;text-decoration:none;margin-top:.2em}.askfree .af-b:hover{background:#124a72}
