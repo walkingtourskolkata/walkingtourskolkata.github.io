@@ -1,7 +1,8 @@
 /* Walking Tours Kolkata - translation offer.
    Detects the visitor's language (browser settings first, then time zone)
-   and offers to show the site in Spanish, French, Portuguese, Chinese,
-   Malay or Indonesian through Google Translate. Nothing is sent anywhere
+   and offers to show the site in their language. Pages that have a real
+   translation (hreflang links in the head) open it; the others go through
+   Google Translate. Nothing is sent anywhere
    until the visitor chooses a language. */
 (function () {
   if (/\.translate\.goog$/.test(location.hostname)) return; // already translated
@@ -9,6 +10,7 @@
   var LANGS = {
     es: { name: 'Español', ask: '¿Ver esta página en español?', yes: 'Sí, traducir', no: 'No, gracias' },
     fr: { name: 'Français', ask: 'Voir cette page en français ?', yes: 'Oui, traduire', no: 'Non, merci' },
+    de: { name: 'Deutsch', ask: 'Diese Seite auf Deutsch ansehen?', yes: 'Ja, übersetzen', no: 'Nein, danke' },
     pt: { name: 'Português', ask: 'Ver esta página em português?', yes: 'Sim, traduzir', no: 'Não, obrigado' },
     'zh-CN': { name: '中文', ask: '要用中文查看此页面吗？', yes: '是，翻译', no: '不用了' },
     ms: { name: 'Bahasa Melayu', ask: 'Lihat halaman ini dalam Bahasa Melayu?', yes: 'Ya, terjemah', no: 'Tidak, terima kasih' },
@@ -23,6 +25,7 @@
       'America/Puerto_Rico', 'America/Monterrey', 'America/Cancun', 'America/Tijuana'],
     fr: ['Europe/Paris', 'Europe/Monaco', 'Europe/Luxembourg', 'Africa/Abidjan', 'Africa/Dakar', 'Africa/Casablanca',
       'Africa/Tunis', 'Africa/Algiers', 'Indian/Reunion', 'Indian/Mauritius', 'Pacific/Tahiti', 'Pacific/Noumea'],
+    de: ['Europe/Berlin', 'Europe/Busingen', 'Europe/Vienna', 'Europe/Zurich', 'Europe/Vaduz'],
     pt: ['Europe/Lisbon', 'Atlantic/Madeira', 'Atlantic/Azores', 'America/Sao_Paulo', 'America/Fortaleza', 'America/Recife',
       'America/Bahia', 'America/Manaus', 'America/Belem', 'Africa/Luanda', 'Africa/Maputo'],
     'zh-CN': ['Asia/Shanghai', 'Asia/Chongqing', 'Asia/Harbin', 'Asia/Urumqi', 'Asia/Hong_Kong', 'Asia/Macau', 'Asia/Taipei'],
@@ -48,11 +51,20 @@
     return null;
   }
 
+  var PAGE = (document.documentElement.lang || 'en').split('-')[0]; // language this page is written in
+  function real(code) { // our own page in that language, if there is one
+    var l = document.querySelector('link[rel="alternate"][hreflang="' + code + '"]');
+    return l ? new URL(l.href).pathname : '';
+  }
+
   function goTo(code) {
     store('wtk-lang', code);
     track('translate_select', code);
+    var own = real(code);
+    if (own) { location.href = own + location.hash; return; }
+    var path = real('en') || location.pathname; // always translate from the English page
     var host = location.hostname.replace(/-/g, '--').replace(/\./g, '-') + '.translate.goog';
-    location.href = 'https://' + host + location.pathname +
+    location.href = 'https://' + host + path +
       '?_x_tr_sl=en&_x_tr_tl=' + encodeURIComponent(code) + '&_x_tr_hl=' + encodeURIComponent(code) + '&_x_tr_pto=wapp' + location.hash;
   }
 
@@ -60,8 +72,7 @@
     '.wtk-tr p{margin:0 0 10px;font-weight:600}.wtk-tr .r{display:flex;gap:8px;flex-wrap:wrap}' +
     '.wtk-tr button,.wtk-tr select{font:inherit;border-radius:999px;padding:.45em 1em;cursor:pointer;border:1px solid #16201b;background:#fff}' +
     '.wtk-tr .y{background:#f4c23d;border-color:#f4c23d;font-weight:600}.wtk-tr select{margin-top:10px;width:100%;border-radius:10px}' +
-    '.wtk-lang{display:inline-flex;align-items:center;gap:6px;background:none;border:1px solid rgba(255,255,255,.4);color:inherit;border-radius:999px;padding:4px 12px;font:inherit;font-size:.85rem;cursor:pointer}' +
-    '@media(min-width:821px){.wtk-tr{bottom:20px}}';
+        '@media(min-width:821px){.wtk-tr{bottom:20px}}';
   var st = document.createElement('style'); st.textContent = css; document.head.appendChild(st);
 
   function picker(label) {
@@ -73,43 +84,57 @@
     return s;
   }
 
-  function showOffer(code, manual) {
+  function showOffer(code) {
     if (document.querySelector('.wtk-tr')) return;
-    var L = code ? LANGS[code] : null;
+    var L = LANGS[code];
     var box = document.createElement('div');
     box.className = 'wtk-tr'; box.setAttribute('role', 'dialog'); box.setAttribute('aria-label', 'Translate this page');
     var p = document.createElement('p');
-    p.textContent = L ? L.ask : 'Read this page in your language';
+    p.textContent = L.ask;
     box.appendChild(p);
     var row = document.createElement('div'); row.className = 'r';
     if (L) {
-      var y = document.createElement('button'); y.className = 'y'; y.textContent = L.yes; y.onclick = function () { goTo(code); };
+      var y = document.createElement('button'); y.className = 'y'; y.textContent = real(code) ? L.yes.split(',')[0] : L.yes; y.onclick = function () { goTo(code); };
       row.appendChild(y);
     }
-    var n = document.createElement('button'); n.textContent = L ? L.no : 'Close';
-    n.onclick = function () { store('wtk-lang-dismissed', '1'); track('translate_dismiss', code || 'manual'); box.remove(); };
+    var n = document.createElement('button'); n.textContent = L.no;
+    n.onclick = function () { store('wtk-lang-dismissed', '1'); track('translate_dismiss', code); box.remove(); };
     row.appendChild(n);
     box.appendChild(row);
-    box.appendChild(picker(L ? 'Other languages…' : 'Choose a language…'));
+    box.appendChild(picker());
     document.body.appendChild(box);
-    if (!manual) track('translate_prompt', code);
+    track('translate_prompt', code);
   }
 
-  function addFooterButton() {
-    var f = document.querySelector('footer .wrap > div:last-child') || document.querySelector('footer');
-    if (!f) return;
+  function addHeaderButton() {
+    var nav = document.getElementById('nav2');
+    var btn = nav && nav.querySelector(':scope > .btn');
+    if (!btn) return;
+    var box = document.createElement('div'); box.className = 'wtk-hl notranslate'; box.setAttribute('translate', 'no');
     var b = document.createElement('button');
-    b.type = 'button'; b.className = 'wtk-lang';
-    b.innerHTML = '<span aria-hidden="true">🌐</span> Language';
-    b.onclick = function () { showOffer(null, true); };
-    var wrap = document.createElement('div'); wrap.style.marginTop = '10px'; wrap.appendChild(b);
-    f.appendChild(wrap);
+    b.type = 'button'; b.setAttribute('aria-expanded', 'false'); b.setAttribute('aria-label', 'Language: ' + PAGE.toUpperCase());
+    b.innerHTML = '<svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.6 2.6 3.9 5.6 3.9 9s-1.3 6.4-3.9 9c-2.6-2.6-3.9-5.6-3.9-9s1.3-6.4 3.9-9z"/></svg><span>' + PAGE.toUpperCase() + '</span>';
+    var m = document.createElement('div'); m.className = 'wtk-hm';
+    function add(code, name) {
+      var a = document.createElement('a'); a.lang = code; a.textContent = name; a.href = real(code) || '#';
+      if (code === PAGE) a.setAttribute('aria-current', 'page');
+      a.onclick = function (e) { e.preventDefault(); set(false); if (code !== PAGE) goTo(code); };
+      m.appendChild(a);
+    }
+    add('en', 'English');
+    ['fr', 'es', 'de', 'pt', 'zh-CN', 'ms', 'id'].forEach(function (c) { add(c, LANGS[c].name); });
+    function set(o) { box.classList.toggle('open', o); b.setAttribute('aria-expanded', o ? 'true' : 'false'); }
+    b.onclick = function () { set(!box.classList.contains('open')); };
+    document.addEventListener('click', function (e) { if (!box.contains(e.target)) set(false); });
+    document.addEventListener('keydown', function (e) { if (e.key === 'Escape') set(false); });
+    box.appendChild(b); box.appendChild(m);
+    nav.insertBefore(box, btn);
   }
 
   function init() {
-    addFooterButton();
+    addHeaderButton();
     var code = detect();
-    if (code && !store('wtk-lang-dismissed')) setTimeout(function () { showOffer(code, false); }, 1200);
+    if (PAGE === 'en' && code && !store('wtk-lang-dismissed')) setTimeout(function () { showOffer(code); }, 1200);
   }
   if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', init); else init();
 })();
