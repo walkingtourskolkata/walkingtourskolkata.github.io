@@ -6,6 +6,18 @@
 window.dataLayer = window.dataLayer || [];
 function gtag(){dataLayer.push(arguments);}
 gtag('js', new Date());
+/* own devices: open any page once with ?notrack=1 (undo with ?notrack=0) */
+(function () {
+  var q = location.search, on = /[?&]notrack=1\b/.test(q), off = /[?&]notrack=0\b/.test(q), s = null;
+  try { if (on) localStorage.setItem('wtk_notrack', '1'); if (off) localStorage.removeItem('wtk_notrack'); s = localStorage.getItem('wtk_notrack'); } catch (e) {}
+  if (on || s === '1' || navigator.webdriver) window['ga-disable-G-FRSCC6Q1EP'] = true;
+  if (on || off) document.addEventListener('DOMContentLoaded', function () {
+    var d = document.createElement('p'); d.setAttribute('role', 'status');
+    d.style.cssText = 'position:fixed;left:12px;right:12px;top:76px;z-index:9999;margin:0 auto;max-width:460px;background:#0b3553;color:#fff;padding:14px 18px;border-radius:12px;font:600 15px/1.45 Inter,system-ui,sans-serif;text-align:center';
+    d.textContent = on ? 'Done. Visits from this device and browser are no longer counted in Analytics.' : 'Visits from this device are counted again.';
+    document.body.appendChild(d); setTimeout(function () { d.remove(); }, 9000);
+  });
+})();
 gtag('config', 'G-FRSCC6Q1EP');
 document.addEventListener('click', function (e) {
   var a = e.target.closest && e.target.closest('a[href]');
@@ -15,6 +27,10 @@ document.addEventListener('click', function (e) {
   else if (h.indexOf('viator.com') > -1) gtag('event', 'viator_click', { link_url: h });
   else if (h.indexOf('wa.me') > -1 || h.indexOf('whatsapp.com') > -1) gtag('event', 'whatsapp_click', { link_url: h });
   else if (h.indexOf('mailto:') === 0) gtag('event', 'email_click', { link_url: h.split('?')[0] });
+  else {
+    var m = a.hostname === location.hostname && a.pathname.match(/^\/(heritage-walk-kolkata|kolkata-food-tour|sunrise-walk-kolkata|eco-park-kolkata-tour|private-tour-kolkata|kolkata-airport-pickup)\/?$/);
+    if (m && a.pathname !== location.pathname) gtag('event', 'tour_click', { tour: m[1], link_url: a.pathname, from_page: location.pathname });
+  }
 });
 </script>
 <title>Visum Indien 2027: Kosten, Dauer &amp; e-Visa beantragen</title><meta name="description" content="Visum Indien für Deutsche: e-Visa ab 10 US$, Dauer, offizielle Seite, Foto, Reisepass und Ankunft in Kolkata. Einfach erklärt von einem lokalen Guide."><link rel="canonical" href="https://walkingtourskolkata.com/de/visum-indien/">

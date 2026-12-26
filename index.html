@@ -8,6 +8,18 @@
 window.dataLayer = window.dataLayer || [];
 function gtag(){dataLayer.push(arguments);}
 gtag('js', new Date());
+/* own devices: open any page once with ?notrack=1 (undo with ?notrack=0) */
+(function () {
+  var q = location.search, on = /[?&]notrack=1\b/.test(q), off = /[?&]notrack=0\b/.test(q), s = null;
+  try { if (on) localStorage.setItem('wtk_notrack', '1'); if (off) localStorage.removeItem('wtk_notrack'); s = localStorage.getItem('wtk_notrack'); } catch (e) {}
+  if (on || s === '1' || navigator.webdriver) window['ga-disable-G-FRSCC6Q1EP'] = true;
+  if (on || off) document.addEventListener('DOMContentLoaded', function () {
+    var d = document.createElement('p'); d.setAttribute('role', 'status');
+    d.style.cssText = 'position:fixed;left:12px;right:12px;top:76px;z-index:9999;margin:0 auto;max-width:460px;background:#0b3553;color:#fff;padding:14px 18px;border-radius:12px;font:600 15px/1.45 Inter,system-ui,sans-serif;text-align:center';
+    d.textContent = on ? 'Done. Visits from this device and browser are no longer counted in Analytics.' : 'Visits from this device are counted again.';
+    document.body.appendChild(d); setTimeout(function () { d.remove(); }, 9000);
+  });
+})();
 gtag('config', 'G-FRSCC6Q1EP');
 document.addEventListener('click', function (e) {
   var a = e.target.closest && e.target.closest('a[href]');
@@ -17,6 +29,10 @@ document.addEventListener('click', function (e) {
   else if (h.indexOf('viator.com') > -1) gtag('event', 'viator_click', { link_url: h });
   else if (h.indexOf('wa.me') > -1 || h.indexOf('whatsapp.com') > -1) gtag('event', 'whatsapp_click', { link_url: h });
   else if (h.indexOf('mailto:') === 0) gtag('event', 'email_click', { link_url: h.split('?')[0] });
+  else {
+    var m = a.hostname === location.hostname && a.pathname.match(/^\/(heritage-walk-kolkata|kolkata-food-tour|sunrise-walk-kolkata|eco-park-kolkata-tour|private-tour-kolkata|kolkata-airport-pickup)\/?$/);
+    if (m && a.pathname !== location.pathname) gtag('event', 'tour_click', { tour: m[1], link_url: a.pathname, from_page: location.pathname });
+  }
 });
 </script>
 <meta name="viewport" content="width=device-width, initial-scale=1">
@@ -252,7 +268,9 @@ footer a{color:#fff}
 .scarce{background:#fff4d6;border:1px solid #f0d58a;border-radius:12px;padding:10px 14px;font-size:.93rem;margin:0 0 14px;color:var(--ink)}.scarce b{color:#8a5a00}
 </style>
 <link rel="stylesheet" href="/assets/nav2.css?v=7">
-<style>.brand{flex:none;display:flex!important;align-items:center;gap:11px;text-decoration:none}.brand img{background:none!important;padding:0!important;border-radius:50%!important;height:60px!important;width:60px!important}.brand .bn{font-family:Fraunces,Georgia,serif;font-weight:650;font-size:1.22rem;line-height:1.05;color:#0b3553;opacity:1}footer{background:#0b3553!important;color:#e6f1fa!important}footer a,footer b{color:#fff!important}@media(max-width:820px){.brand img{height:50px!important;width:50px!important}.brand .bn{font-size:1.05rem}}@media(max-width:440px){.nav2-toggle .lbl{display:none}.nav2-toggle{padding:1em .95em!important}}@media(max-width:480px){.brand{gap:8px}.brand img{height:46px!important;width:46px!important}.brand .bn{font-size:.9rem}.nav nav.nav2>.btn{padding:.6em .8em;font-size:.82rem}}@media(max-width:340px){.nav nav.nav2>.btn{display:none}}</style>
+<style>.brand{flex:none;display:flex!important;align-items:center;gap:11px;text-decoration:none}.brand img{background:none!important;padding:0!important;border-radius:50%!important;height:60px!important;width:60px!important}.brand .bn{font-family:Fraunces,Georgia,serif;font-weight:650;font-size:1.22rem;line-height:1.05;color:#0b3553;opacity:1}footer{background:#0b3553!important;color:#e6f1fa!important}footer a,footer b{color:#fff!important}@media(max-width:820px){.brand img{height:50px!important;width:50px!important}.brand .bn{font-size:1.05rem}}@media(max-width:440px){.nav2-toggle .lbl{display:none}.nav2-toggle{padding:1em .95em!important}}@media(max-width:480px){.brand{gap:8px}.brand img{height:46px!important;width:46px!important}.brand .bn{font-size:.9rem}.nav nav.nav2>.btn{padding:.6em .8em;font-size:.82rem}}@media(max-width:340px){.nav nav.nav2>.btn{display:none}}/* phones: heading, price and booking button first, photos below (added 26 Dec 2026) */
+@media(max-width:820px){.hero{justify-content:flex-start;min-height:0}.hero .wrap{order:1;display:flex;flex-direction:column;align-items:flex-start;padding-top:26px;padding-bottom:18px}.hero .wrap>*{order:9}.hero .wrap>h1{order:1}.hero .wrap>.display{order:2;font-size:clamp(2rem,8.6vw,2.6rem);margin-bottom:.35em}.hero .wrap>.sub{order:3;font-size:1rem!important;line-height:1.5;margin-bottom:.8em}.hero .wrap>.price-note{order:4;margin:0 0 .9em}.hero .wrap>.cta-row{order:5;width:100%;margin-bottom:1.1em}.hero .wrap>.stars{order:6;margin-bottom:.9em}.hero .wrap>.paylater{order:7}.hero .wrap>.hero-alt{order:8;margin:.2em 0 0}.hero .snap{order:2;margin:34px 0 34px 5%}.hero .snap2{top:auto;bottom:22px}}
+</style>
 </head>
 <body>
 
