@@ -1,0 +1,55 @@
+name: Notify search engines (IndexNow)
+
+# Every time the site changes on main, tell Bing, Yandex and other IndexNow
+# engines which pages changed, so ChatGPT search (which uses Bing) and Bing
+# pick up updates within hours instead of days.
+on:
+  push:
+    branches: [main]
+    paths: ["**.html", "sitemap.xml", "llms.txt"]
+  workflow_dispatch:
+
+jobs:
+  indexnow:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 2
+      - name: Wait for GitHub Pages to publish
+        run: sleep 120
+      - name: Send changed URLs
+        env:
+          KEY: 9bb3280ad971d03bdd13c09104c85ddc
+          HOST: walkingtourskolkata.com
+        run: |
+          python3 - <<'PY'
+          import json, os, subprocess, urllib.request
+          host, key = os.environ["HOST"], os.environ["KEY"]
+          try:
+              files = subprocess.check_output(["git", "diff", "--name-only", "HEAD~1", "HEAD"], text=True).split()
+          except subprocess.CalledProcessError:
+              files = []
+          urls = set()
+          for f in files:
+              if not f.endswith(".html") or f in ("404.html",) or f.startswith(("google", "yandex")) or "/review/" in f:
+                  continue
+              if not os.path.exists(f):
+                  continue
+              if f == "index.html":
+                  path = "/"
+              elif f.endswith("/index.html"):
+                  path = "/" + f[: -len("index.html")]
+              else:
+                  path = "/" + f[: -len(".html")]
+              urls.add(f"https://{host}{path}")
+          if not urls:
+              urls.add(f"https://{host}/")
+          urls = sorted(urls)[:10000]
+          body = json.dumps({"host": host, "key": key, "keyLocation": f"https://{host}/{key}.txt", "urlList": urls}).encode()
+          req = urllib.request.Request("https://api.indexnow.org/indexnow", data=body, headers={"Content-Type": "application/json; charset=utf-8"})
+          with urllib.request.urlopen(req, timeout=30) as r:
+              print("IndexNow status", r.status, "for", len(urls), "URLs")
+          for u in urls:
+              print(" ", u)
+          PY
